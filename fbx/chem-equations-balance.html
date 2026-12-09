@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to balance chemical equations – 20 step-by-step worked examples</title>
+<style>
+  :root {
+    --primary: #1e3a8a;
+    --primary-light: #eff6ff;
+    --accent: #0284c7;
+    --text: #1f2937;
+    --muted: #4b5563;
+    --border: #d1d5db;
+    --bg: #f9fafb;
+    --card-bg: #ffffff;
+    --box-bg: #f0fdf4;
+    --box-border: #16a34a;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--bg);
+    margin: 0;
+    padding: 20px;
+  }
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    padding: 32px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  }
+  h1 {
+    color: var(--primary);
+    font-size: 2rem;
+    border-bottom: 3px solid var(--primary);
+    padding-bottom: 10px;
+    margin-top: 0;
+  }
+  h2 {
+    color: var(--primary);
+    font-size: 1.5rem;
+    margin-top: 2.2rem;
+    background: var(--primary-light);
+    padding: 10px 16px;
+    border-left: 5px solid var(--primary);
+    border-radius: 4px;
+  }
+  h3 {
+    color: #0f172a;
+    font-size: 1.2rem;
+    margin-top: 1.6rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 4px;
+  }
+  p {
+    margin: 0.8rem 0;
+  }
+  blockquote {
+    background: #fefce8;
+    border-left: 4px solid #eab308;
+    margin: 1rem 0;
+    padding: 12px 18px;
+    font-weight: 600;
+    color: #713f12;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    max-width: 550px;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 12px;
+    text-align: left;
+  }
+  th {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .equation {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 1.15rem;
+    background: #f3f4f6;
+    padding: 8px 14px;
+    border-radius: 6px;
+    display: inline-block;
+    margin: 6px 0;
+  }
+  .final-box {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background: var(--box-bg);
+    border: 2px solid var(--box-border);
+    color: #14532d;
+    padding: 10px 16px;
+    border-radius: 6px;
+    display: inline-block;
+    margin: 8px 0 16px 0;
+  }
+  .example-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 16px 22px;
+    margin: 18px 0;
+    background: #ffffff;
+  }
+  .example-card h3 {
+    margin-top: 0;
+    color: var(--accent);
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .frac {
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center;
+    font-size: 0.9em;
+    margin: 0 2px;
+  }
+  .frac > span {
+    display: block;
+    padding: 0 2px;
+  }
+  .frac span.bottom {
+    border-top: 1px solid currentColor;
+  }
+  .quiz-box {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 12px 0;
+    background: #f8fafc;
+  }
+  .quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #e2e8f0;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .btn-group {
+    margin-top: 10px;
+  }
+  button {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-right: 8px;
+  }
+  button.secondary {
+    background-color: #475569;
+  }
+  button:hover {
+    opacity: 0.9;
+  }
+  .reveal-text {
+    display: none;
+    margin-top: 8px;
+    padding: 8px 12px;
+    background: #ffffff;
+    border-left: 3px solid var(--accent);
+    border-radius: 4px;
+    font-size: 0.95rem;
+  }
+  .note-box {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 24px;
+  }
+  @media (max-width: 600px) {
+    .container { padding: 18px; }
+  }
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="pagination" class="section-p1">
+<a href="fb.html">1</a>
+
+
+<a href="fb2.html">></i></a>
+<a href="fb500.html">>|</i></a>
+    </section>
+<div class="container">
+
+  <h1>How to balance chemical equations – 20 step-by-step worked examples</h1>
+  <p>Let's learn from beginner level to more advanced level, using simple explanations and showing every calculation.</p>
+
+  <h2>PART 1: Understanding chemical equation balancing</h2>
+
+  <h3>1. What does balancing a chemical equation mean?</h3>
+  <p>Balancing a chemical equation means making sure that the number of atoms of each element on the left-hand side is equal to the number of atoms on the right-hand side.</p>
+  <p>This follows the Law of Conservation of Mass:</p>
+  <blockquote>Matter cannot be created or destroyed during a chemical reaction.</blockquote>
+
+  <p>For example:</p>
+  <div class="equation">H<sub>2</sub> + O<sub>2</sub> &rarr; H<sub>2</sub>O</div>
+
+  <p>Count the atoms:</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Element</th>
+        <th>Left side</th>
+        <th>Right side</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Hydrogen (H)</td>
+        <td>2</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>Oxygen (O)</td>
+        <td>2</td>
+        <td>1</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Oxygen is not balanced.</p>
+  <p>We need to put a coefficient (2) before water:</p>
+  <div class="equation">H<sub>2</sub> + O<sub>2</sub> &rarr; 2H<sub>2</sub>O</div>
+
+  <p>Now hydrogen is 2 on the left but 4 on the right, so put 2 before hydrogen:</p>
+  <div class="equation">2H<sub>2</sub> + O<sub>2</sub> &rarr; 2H<sub>2</sub>O &nbsp;&nbsp;<em>(Balanced equation)</em></div>
+
+  <p>Both sides now have:</p>
+  <ul>
+    <li>Hydrogen = 4 atoms.</li>
+    <li>Oxygen = 2 atoms.</li>
+  </ul>
+
+  <h3>2. Five important rules</h3>
+  <ul>
+    <li>Count atoms on the left and right.</li>
+    <li>Change coefficients (large numbers in front of formulas).</li>
+    <li>Never change subscripts (small numbers inside formulas).</li>
+    <li>Balance elements one at a time.</li>
+    <li>Reduce coefficients to the smallest whole-number ratio.</li>
+  </ul>
+
+  <p><strong>Important difference:</strong></p>
+  <ul>
+    <li><strong>2H<sub>2</sub>O</strong> means 2 water molecules.</li>
+    <li><strong>H<sub>2</sub>O<sub>2</sub></strong> is a different chemical substance (hydrogen peroxide).</li>
+  </ul>
+  <p>Never change the small numbers when balancing.</p>
+
+  <h2>PART 2: Twenty worked examples</h2>
+
+  <div class="example-card">
+    <h3>Example 1: Formation of water</h3>
+    <p><strong>Balance:</strong> <span class="equation">H<sub>2</sub> + O<sub>2</sub> &rarr; H<sub>2</sub>O</span></p>
+    <p><strong>Step 1:</strong> Count the atoms.</p>
+    <table>
+      <thead><tr><th>Element</th><th>Left</th><th>Right</th></tr></thead>
+      <tbody>
+        <tr><td>H</td><td>2</td><td>2</td></tr>
+        <tr><td>O</td><td>2</td><td>1</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Step 2:</strong> Balance oxygen. Put 2 before water:</p>
+    <div class="equation">H<sub>2</sub> + O<sub>2</sub> &rarr; 2H<sub>2</sub>O</div>
+    <p><strong>Step 3:</strong> Balance hydrogen. There are now 4 hydrogen atoms on the right. Put 2 before hydrogen:</p>
+    <div class="equation">2H<sub>2</sub> + O<sub>2</sub> &rarr; 2H<sub>2</sub>O</div>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">2H<sub>2</sub> + O<sub>2</sub> &rarr; 2H<sub>2</sub>O</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 2: Formation of ammonia</h3>
+    <p><strong>Balance:</strong> <span class="equation">N<sub>2</sub> + H<sub>2</sub> &rarr; NH<sub>3</sub></span></p>
+    <p><strong>Step 1:</strong> Count atoms.</p>
+    <ul>
+      <li>Left: N = 2, H = 2.</li>
+      <li>Right: N = 1, H = 3.</li>
+    </ul>
+    <p><strong>Step 2:</strong> Balance nitrogen by putting 2 before ammonia.</p>
+    <div class="equation">N<sub>2</sub> + H<sub>2</sub> &rarr; 2NH<sub>3</sub></div>
+    <p><strong>Step 3:</strong> Count hydrogen on the right: 2 &times; 3 = 6. Put 3 before hydrogen.</p>
+    <div class="equation">N<sub>2</sub> + 3H<sub>2</sub> &rarr; 2NH<sub>3</sub></div>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">N<sub>2</sub> + 3H<sub>2</sub> &rarr; 2NH<sub>3</sub></div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 3: Formation of sodium chloride</h3>
+    <p><strong>Balance:</strong> <span class="equation">Na + Cl<sub>2</sub> &rarr; NaCl</span></p>
+    <p><strong>Step 1:</strong> Count atoms.</p>
+    <ul>
+      <li>Left: Na = 1, Cl = 2.</li>
+      <li>Right: Na = 1, Cl = 1.</li>
+    </ul>
+    <p><strong>Step 2:</strong> Put 2 before NaCl.</p>
+    <div class="equation">Na + Cl<sub>2</sub> &rarr; 2NaCl</div>
+    <p><strong>Step 3:</strong> There are now 2 sodium atoms on the right. Put 2 before Na.</p>
+    <div class="equation">2Na + Cl<sub>2</sub> &rarr; 2NaCl</div>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">2Na + Cl<sub>2</sub> &rarr; 2NaCl</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 4: Magnesium reacting with oxygen</h3>
+    <p><strong>Balance:</strong> <span class="equation">Mg + O<sub>2</sub> &rarr; MgO</span></p>
+    <p><strong>Step 1:</strong> Oxygen is 2 on the left and 1 on the right.</p>
+    <p><strong>Step 2:</strong> Put 2 before MgO.</p>
+    <div class="equation">Mg + O<sub>2</sub> &rarr; 2MgO</div>
+    <p><strong>Step 3:</strong> Magnesium is now 2 on the right. Put 2 before Mg.</p>
+    <div class="equation">2Mg + O<sub>2</sub> &rarr; 2MgO</div>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">2Mg + O<sub>2</sub> &rarr; 2MgO</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 5: Iron reacting with oxygen</h3>
+    <p><strong>Balance:</strong> <span class="equation">Fe + O<sub>2</sub> &rarr; Fe<sub>2</sub>O<sub>3</sub></span></p>
+    <p><strong>Step 1:</strong> Count atoms.</p>
+    <ul>
+      <li>Left: Fe = 1, O = 2.</li>
+      <li>Right: Fe = 2, O = 3.</li>
+    </ul>
+    <p><strong>Step 2:</strong> Find a common number for oxygen. The lowest common multiple of 2 and 3 is 6. Put 3 before oxygen and 2 before iron oxide:</p>
+    <div class="equation">Fe + 3O<sub>2</sub> &rarr; 2Fe<sub>2</sub>O<sub>3</sub></div>
+    <p><strong>Step 3:</strong> Balance iron. There are 4 iron atoms on the right. Put 4 before Fe.</p>
+    <div class="equation">4Fe + 3O<sub>2</sub> &rarr; 2Fe<sub>2</sub>O<sub>3</sub></div>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">4Fe + 3O<sub>2</sub> &rarr; 2Fe<sub>2</sub>O<sub>3</sub></div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 6: Combustion of methane</h3>
+    <p><strong>Balance:</strong> <span class="equation">CH<sub>4</sub> + O<sub>2</sub> &rarr; CO<sub>2</sub> + H<sub>2</sub>O</span></p>
+    <p><strong>Step 1:</strong> Balance carbon. There is 1 carbon on each side. Already balanced.</p>
+    <p><strong>Step 2:</strong> Balance hydrogen. There are 4 hydrogen atoms on the left. Put 2 before water:</p>
+    <div class="equation">CH<sub>4</sub> + O<sub>2</sub> &rarr; CO<sub>2</sub> + 2H<sub>2</sub>O</div>
+    <p><strong>Step 3:</strong> Balance oxygen. Right side:</p>
+    <ul>
+      <li>CO<sub>2</sub>: 2 oxygen atoms.</li>
+      <li>2H<sub>2</sub>O: 2 oxygen atoms.</li>
+    </ul>
+    <p>Total = 4 oxygen atoms. Put 2 before oxygen on the left.</p>
+    <div class="equation">CH<sub>4</sub> + 2O<sub>2</sub> &rarr; CO<sub>2</sub> + 2H<sub>2</sub>O</div>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">CH<sub>4</sub> + 2O<sub>2</sub> &rarr; CO<sub>2</sub> + 2H<sub>2</sub>O</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 7: Combustion of ethane</h3>
+    <p><strong>Balance:</strong> <span class="equation">C<sub>2</sub>H<sub>6</sub> + O<sub>2</sub> &rarr; CO<sub>2</sub> + H<sub>2</sub>O</span></p>
+    <p><strong>Step 1:</strong> Balance carbon. There are 2 carbons on the left.</p>
+    <div class="equation">C<sub>2</sub>H<sub>6</sub> + O<sub>2</sub> &rarr; 2CO<sub>2</sub> + H<sub>2</sub>O</div>
+    <p><strong>Step 2:</strong> Balance hydrogen. There are 6 hydrogen atoms on the left. Put 3 before water.</p>
+    <div class="equation">C<sub>2</sub>H<sub>6</sub> + O<sub>2</sub> &rarr; 2CO<sub>2</sub> + 3H<sub>2</sub>O</div>
+    <p><strong>Step 3:</strong> Count oxygen on the right:</p>
+    <ul>
+      <li>2CO<sub>2</sub>: 4 oxygen atoms.</li>
+      <li>3H<sub>2</sub>O: 3 oxygen atoms.</li>
+    </ul>
+    <p>Total = 7. Put <span class="frac"><span>7</span><span class="bottom">2</span></span> before oxygen.</p>
+    <div class="equation">C<sub>2</sub>H<sub>6</sub> + <span class="frac"><span>7</span><span class="bottom">2</span></span>O<sub>2</sub> &rarr; 2CO<sub>2</sub> + 3H<sub>2</sub>O</div>
+    <p><strong>Step 4:</strong> Remove the fraction by multiplying everything by 2.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">2C<sub>2</sub>H<sub>6</sub> + 7O<sub>2</sub> &rarr; 4CO<sub>2</sub> + 6H<sub>2</sub>O</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 8: Combustion of propane</h3>
+    <p><strong>Balance:</strong> <span class="equation">C<sub>3</sub>H<sub>8</sub> + O<sub>2</sub> &rarr; CO<sub>2</sub> + H<sub>2</sub>O</span></p>
+    <p><strong>Step 1:</strong> Balance carbon. There are 3 carbon atoms on the left.</p>
+    <div class="equation">C<sub>3</sub>H<sub>8</sub> + O<sub>2</sub> &rarr; 3CO<sub>2</sub> + H<sub>2</sub>O</div>
+    <p><strong>Step 2:</strong> Balance hydrogen. There are 8 hydrogen atoms on the left. Put 4 before water.</p>
+    <div class="equation">C<sub>3</sub>H<sub>8</sub> + O<sub>2</sub> &rarr; 3CO<sub>2</sub> + 4H<sub>2</sub>O</div>
+    <p><strong>Step 3:</strong> Balance oxygen. Right side:</p>
+    <ul>
+      <li>3CO<sub>2</sub>: 6 oxygen atoms.</li>
+      <li>4H<sub>2</sub>O: 4 oxygen atoms.</li>
+    </ul>
+    <p>Total = 10 oxygen atoms. Put 5 before oxygen.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">C<sub>3</sub>H<sub>8</sub> + 5O<sub>2</sub> &rarr; 3CO<sub>2</sub> + 4H<sub>2</sub>O</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 9: Combustion of butane</h3>
+    <p><strong>Balance:</strong> <span class="equation">C<sub>4</sub>H<sub>10</sub> + O<sub>2</sub> &rarr; CO<sub>2</sub> + H<sub>2</sub>O</span></p>
+    <p><strong>Step 1:</strong> Balance carbon. Put 4 before carbon dioxide.</p>
+    <div class="equation">C<sub>4</sub>H<sub>10</sub> + O<sub>2</sub> &rarr; 4CO<sub>2</sub> + H<sub>2</sub>O</div>
+    <p><strong>Step 2:</strong> Balance hydrogen. Put 5 before water.</p>
+    <div class="equation">C<sub>4</sub>H<sub>10</sub> + O<sub>2</sub> &rarr; 4CO<sub>2</sub> + 5H<sub>2</sub>O</div>
+    <p><strong>Step 3:</strong> Count oxygen on the right:</p>
+    <ul>
+      <li>4CO<sub>2</sub>: 8 oxygen atoms.</li>
+      <li>5H<sub>2</sub>O: 5 oxygen atoms.</li>
+    </ul>
+    <p>Total = 13 oxygen atoms. Put <span class="frac"><span>13</span><span class="bottom">2</span></span> before oxygen.</p>
+    <div class="equation">C<sub>4</sub>H<sub>10</sub> + <span class="frac"><span>13</span><span class="bottom">2</span></span>O<sub>2</sub> &rarr; 4CO<sub>2</sub> + 5H<sub>2</sub>O</div>
+    <p><strong>Step 4:</strong> Multiply everything by 2.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">2C<sub>4</sub>H<sub>10</sub> + 13O<sub>2</sub> &rarr; 8CO<sub>2</sub> + 10H<sub>2</sub>O</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 10: Reaction of zinc with hydrochloric acid</h3>
+    <p><strong>Balance:</strong> <span class="equation">Zn + HCl &rarr; ZnCl<sub>2</sub> + H<sub>2</sub></span></p>
+    <p><strong>Step 1:</strong> Zinc is already balanced.</p>
+    <p><strong>Step 2:</strong> There are 2 chlorine atoms on the right. Put 2 before HCl.</p>
+    <div class="equation">Zn + 2HCl &rarr; ZnCl<sub>2</sub> + H<sub>2</sub></div>
+    <p><strong>Step 3:</strong> Count hydrogen.</p>
+    <ul>
+      <li>Left = 2.</li>
+      <li>Right = 2.</li>
+    </ul>
+    <p>Already balanced.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">Zn + 2HCl &rarr; ZnCl<sub>2</sub> + H<sub>2</sub></div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 11: Aluminium reacting with oxygen</h3>
+    <p><strong>Balance:</strong> <span class="equation">Al + O<sub>2</sub> &rarr; Al<sub>2</sub>O<sub>3</sub></span></p>
+    <p><strong>Step 1:</strong> Oxygen has 2 atoms on the left and 3 on the right. LCM of 2 and 3 = 6. Put 3 before oxygen and 2 before aluminium oxide.</p>
+    <div class="equation">Al + 3O<sub>2</sub> &rarr; 2Al<sub>2</sub>O<sub>3</sub></div>
+    <p><strong>Step 2:</strong> Count aluminium on the right: 2 &times; 2 = 4. Put 4 before aluminium.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">4Al + 3O<sub>2</sub> &rarr; 2Al<sub>2</sub>O<sub>3</sub></div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 12: Potassium chlorate decomposition</h3>
+    <p><strong>Balance:</strong> <span class="equation">KClO<sub>3</sub> &rarr; KCl + O<sub>2</sub></span></p>
+    <p><strong>Step 1:</strong> Potassium and chlorine are already equal.</p>
+    <p><strong>Step 2:</strong> Balance oxygen.</p>
+    <ul>
+      <li>Left = 3.</li>
+      <li>Right = 2.</li>
+    </ul>
+    <p>LCM of 3 and 2 = 6. Put 2 before potassium chlorate and 3 before oxygen.</p>
+    <div class="equation">2KClO<sub>3</sub> &rarr; KCl + 3O<sub>2</sub></div>
+    <p><strong>Step 3:</strong> Balance potassium and chlorine. Put 2 before KCl.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">2KClO<sub>3</sub> &rarr; 2KCl + 3O<sub>2</sub></div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 13: Calcium reacting with water</h3>
+    <p><strong>Balance:</strong> <span class="equation">Ca + H<sub>2</sub>O &rarr; Ca(OH)<sub>2</sub> + H<sub>2</sub></span></p>
+    <p><strong>Step 1:</strong> Calcium is balanced.</p>
+    <p><strong>Step 2:</strong> Count oxygen. There are 2 oxygen atoms on the right. Put 2 before water.</p>
+    <div class="equation">Ca + 2H<sub>2</sub>O &rarr; Ca(OH)<sub>2</sub> + H<sub>2</sub></div>
+    <p><strong>Step 3:</strong> Count hydrogen. Left = 4. Right:</p>
+    <ul>
+      <li>Ca(OH)<sub>2</sub>: 2 hydrogen atoms.</li>
+      <li>H<sub>2</sub>: 2 hydrogen atoms.</li>
+    </ul>
+    <p>Total = 4.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">Ca + 2H<sub>2</sub>O &rarr; Ca(OH)<sub>2</sub> + H<sub>2</sub></div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 14: Sodium reacting with water</h3>
+    <p><strong>Balance:</strong> <span class="equation">Na + H<sub>2</sub>O &rarr; NaOH + H<sub>2</sub></span></p>
+    <p><strong>Step 1:</strong> Balance sodium by putting 2 before NaOH.</p>
+    <div class="equation">Na + H<sub>2</sub>O &rarr; 2NaOH + H<sub>2</sub></div>
+    <p><strong>Step 2:</strong> Balance sodium on the left.</p>
+    <div class="equation">2Na + H<sub>2</sub>O &rarr; 2NaOH + H<sub>2</sub></div>
+    <p><strong>Step 3:</strong> Balance oxygen. There are 2 oxygen atoms on the right. Put 2 before water.</p>
+    <div class="equation">2Na + 2H<sub>2</sub>O &rarr; 2NaOH + H<sub>2</sub></div>
+    <p><strong>Step 4:</strong> Check hydrogen.</p>
+    <ul>
+      <li>Left = 4.</li>
+      <li>Right = 2 in NaOH + 2 in hydrogen gas = 4.</li>
+    </ul>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">2Na + 2H<sub>2</sub>O &rarr; 2NaOH + H<sub>2</sub></div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 15: Neutralisation of hydrochloric acid</h3>
+    <p><strong>Balance:</strong> <span class="equation">HCl + NaOH &rarr; NaCl + H<sub>2</sub>O</span></p>
+    <p><strong>Step 1:</strong> Count each element.</p>
+    <table>
+      <thead><tr><th>Element</th><th>Left</th><th>Right</th></tr></thead>
+      <tbody>
+        <tr><td>H</td><td>2</td><td>2</td></tr>
+        <tr><td>Cl</td><td>1</td><td>1</td></tr>
+        <tr><td>Na</td><td>1</td><td>1</td></tr>
+        <tr><td>O</td><td>1</td><td>1</td></tr>
+      </tbody>
+    </table>
+    <p>Everything is already balanced!</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">HCl + NaOH &rarr; NaCl + H<sub>2</sub>O</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 16: Sulphuric acid reacting with sodium hydroxide</h3>
+    <p><strong>Balance:</strong> <span class="equation">H<sub>2</sub>SO<sub>4</sub> + NaOH &rarr; Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O</span></p>
+    <p><strong>Step 1:</strong> Balance sodium. There are 2 sodium atoms on the right. Put 2 before NaOH.</p>
+    <div class="equation">H<sub>2</sub>SO<sub>4</sub> + 2NaOH &rarr; Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O</div>
+    <p><strong>Step 2:</strong> Count hydrogen. Left:</p>
+    <ul>
+      <li>H<sub>2</sub>SO<sub>4</sub>: 2 hydrogen atoms.</li>
+      <li>2NaOH: 2 hydrogen atoms.</li>
+    </ul>
+    <p>Total = 4. Put 2 before water.</p>
+    <div class="equation">H<sub>2</sub>SO<sub>4</sub> + 2NaOH &rarr; Na<sub>2</sub>SO<sub>4</sub> + 2H<sub>2</sub>O</div>
+    <p><strong>Step 3:</strong> Check oxygen. Left = 4 + 2 = 6. Right = 4 + 2 = 6.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">H<sub>2</sub>SO<sub>4</sub> + 2NaOH &rarr; Na<sub>2</sub>SO<sub>4</sub> + 2H<sub>2</sub>O</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 17: Calcium carbonate decomposition</h3>
+    <p><strong>Balance:</strong> <span class="equation">CaCO<sub>3</sub> &rarr; CaO + CO<sub>2</sub></span></p>
+    <p><strong>Step 1:</strong> Count calcium. Left = 1; right = 1.</p>
+    <p><strong>Step 2:</strong> Count carbon. Left = 1; right = 1.</p>
+    <p><strong>Step 3:</strong> Count oxygen. Left = 3. Right:</p>
+    <ul>
+      <li>CaO: 1 oxygen atom.</li>
+      <li>CO<sub>2</sub>: 2 oxygen atoms.</li>
+    </ul>
+    <p>Total = 3. Everything is already balanced.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">CaCO<sub>3</sub> &rarr; CaO + CO<sub>2</sub></div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 18: Aluminium reacting with hydrochloric acid</h3>
+    <p><strong>Balance:</strong> <span class="equation">Al + HCl &rarr; AlCl<sub>3</sub> + H<sub>2</sub></span></p>
+    <p><strong>Step 1:</strong> Balance aluminium. Put 2 before aluminium and aluminium chloride.</p>
+    <div class="equation">2Al + HCl &rarr; 2AlCl<sub>3</sub> + H<sub>2</sub></div>
+    <p><strong>Step 2:</strong> Balance chlorine. Right side has 2 &times; 3 = 6. Put 6 before HCl.</p>
+    <div class="equation">2Al + 6HCl &rarr; 2AlCl<sub>3</sub> + H<sub>2</sub></div>
+    <p><strong>Step 3:</strong> Balance hydrogen. Left = 6 hydrogen atoms. Put 3 before hydrogen gas.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">2Al + 6HCl &rarr; 2AlCl<sub>3</sub> + 3H<sub>2</sub></div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 19: Combustion of propanoic acid</h3>
+    <p><strong>Balance:</strong> <span class="equation">C<sub>2</sub>H<sub>5</sub>COOH + O<sub>2</sub> &rarr; CO<sub>2</sub> + H<sub>2</sub>O</span></p>
+    <p>Remember that <strong>C<sub>2</sub>H<sub>5</sub>COOH</strong> contains:</p>
+    <ul>
+      <li>Carbon = 3 atoms.</li>
+      <li>Hydrogen = 6 atoms.</li>
+      <li>Oxygen = 2 atoms.</li>
+    </ul>
+    <p><strong>Step 1:</strong> Balance carbon. Put 3 before carbon dioxide.</p>
+    <div class="equation">C<sub>2</sub>H<sub>5</sub>COOH + O<sub>2</sub> &rarr; 3CO<sub>2</sub> + H<sub>2</sub>O</div>
+    <p><strong>Step 2:</strong> Balance hydrogen. There are 6 hydrogen atoms on the left. Put 3 before water.</p>
+    <div class="equation">C<sub>2</sub>H<sub>5</sub>COOH + O<sub>2</sub> &rarr; 3CO<sub>2</sub> + 3H<sub>2</sub>O</div>
+    <p><strong>Step 3:</strong> Count oxygen on the right:</p>
+    <ul>
+      <li>3CO<sub>2</sub>: 6 oxygen atoms.</li>
+      <li>3H<sub>2</sub>O: 3 oxygen atoms.</li>
+    </ul>
+    <p>Total = 9.</p>
+    <p><strong>Step 4:</strong> Count oxygen already present on the left. The propanoic acid already contains 2 oxygen atoms. Therefore, oxygen gas must supply: 9 &minus; 2 = 7.</p>
+    <p>Since each O<sub>2</sub> molecule contains 2 oxygen atoms: 7 &divide; 2 = <span class="frac"><span>7</span><span class="bottom">2</span></span>. Put <span class="frac"><span>7</span><span class="bottom">2</span></span> before oxygen.</p>
+    <div class="equation">C<sub>2</sub>H<sub>5</sub>COOH + <span class="frac"><span>7</span><span class="bottom">2</span></span>O<sub>2</sub> &rarr; 3CO<sub>2</sub> + 3H<sub>2</sub>O</div>
+    <p><strong>Step 5:</strong> Remove the fraction by multiplying everything by 2.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">2C<sub>2</sub>H<sub>5</sub>COOH + 7O<sub>2</sub> &rarr; 6CO<sub>2</sub> + 6H<sub>2</sub>O</div>
+  </div>
+
+  <div class="example-card">
+    <h3>Example 20: Combustion of glucose</h3>
+    <p><strong>Balance:</strong> <span class="equation">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + O<sub>2</sub> &rarr; CO<sub>2</sub> + H<sub>2</sub>O</span></p>
+    <p><em>This is a useful example in biology and forensic biochemistry.</em></p>
+    <p><strong>Step 1:</strong> Balance carbon. There are 6 carbon atoms on the left. Put 6 before carbon dioxide.</p>
+    <div class="equation">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + O<sub>2</sub> &rarr; 6CO<sub>2</sub> + H<sub>2</sub>O</div>
+    <p><strong>Step 2:</strong> Balance hydrogen. There are 12 hydrogen atoms on the left. Put 6 before water.</p>
+    <div class="equation">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + O<sub>2</sub> &rarr; 6CO<sub>2</sub> + 6H<sub>2</sub>O</div>
+    <p><strong>Step 3:</strong> Count oxygen on the right:</p>
+    <ul>
+      <li>6CO<sub>2</sub>: 12 oxygen atoms.</li>
+      <li>6H<sub>2</sub>O: 6 oxygen atoms.</li>
+    </ul>
+    <p>Total = 18 oxygen atoms.</p>
+    <p><strong>Step 4:</strong> Count oxygen already on the left. Glucose contains 6 oxygen atoms. Therefore: 18 &minus; 6 = 12. Oxygen gas must provide 12 oxygen atoms: 12 &divide; 2 = 6. Put 6 before oxygen gas.</p>
+    <p><strong>Final answer:</strong></p>
+    <div class="final-box">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub> &rarr; 6CO<sub>2</sub> + 6H<sub>2</sub>O</div>
+  </div>
+
+  <h2>PART 3: The easiest method to remember</h2>
+  <p>Whenever you are given a chemical equation, follow these steps:</p>
+
+  <h3>The 5-step balancing method</h3>
+  <ol>
+    <li><strong>Write the unbalanced equation.</strong><br>Example: <span class="equation">Fe + O<sub>2</sub> &rarr; Fe<sub>2</sub>O<sub>3</sub></span></li>
+    <li><strong>Count every atom on both sides.</strong><br>Identify which elements are not balanced.</li>
+    <li><strong>Balance metals and other elements first.</strong><br>Leave hydrogen and oxygen until later when possible.</li>
+    <li><strong>Balance hydrogen and oxygen.</strong><br>Check all atoms again.</li>
+    <li><strong>Check and simplify coefficients.</strong><br>Use the smallest whole numbers possible.</li>
+  </ol>
+
+  <h2>PART 4: Test yourself – 10 practice questions</h2>
+  <p>Try these without looking at the answers.</p>
+
+  <div class="quiz-header">
+    <span>Balancing practice</span>
+    <span id="score-counter">0/10 answered</span>
+  </div>
+
+  <div id="quiz-container"></div>
+
+  <h2>PART 5: Common examination mistakes</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Mistake</th>
+        <th>Correct approach</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Changing subscripts</td>
+        <td>Change coefficients only</td>
+      </tr>
+      <tr>
+        <td>Forgetting oxygen atoms in compounds</td>
+        <td>Count every oxygen source</td>
+      </tr>
+      <tr>
+        <td>Forgetting brackets</td>
+        <td>Multiply atoms inside brackets</td>
+      </tr>
+      <tr>
+        <td>Leaving fractions</td>
+        <td>Multiply all coefficients to remove fractions</td>
+      </tr>
+      <tr>
+        <td>Not checking the final answer</td>
+        <td>Recount every element</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="note-box">
+    <p><strong>My recommendation:</strong> Master Examples 1–10 first, especially combustion reactions. Then practise Examples 11–20 because they introduce more complicated compounds.</p>
+    <p>For your forensic science chemistry examinations, understanding equation balancing will help with combustion, chemical reactions, laboratory analysis and stoichiometric calculations.</p>
+  </div>
+
+</div>
+
+<script>
+  const questions = [
+    {
+      num: 1,
+      eq: "H<sub>2</sub> + Cl<sub>2</sub> &rarr; HCl",
+      hint: "There are 2 H and 2 Cl on the left, but only 1 of each on the right.",
+      ans: "H<sub>2</sub> + Cl<sub>2</sub> &rarr; 2HCl"
+    },
+    {
+      num: 2,
+      eq: "K + O<sub>2</sub> &rarr; K<sub>2</sub>O",
+      hint: "Balance oxygen first by putting 2 before K<sub>2</sub>O, then count potassium.",
+      ans: "4K + O<sub>2</sub> &rarr; 2K<sub>2</sub>O"
+    },
+    {
+      num: 3,
+      eq: "Ca + Cl<sub>2</sub> &rarr; CaCl<sub>2</sub>",
+      hint: "Count Ca and Cl on both sides carefully.",
+      ans: "Ca + Cl<sub>2</sub> &rarr; CaCl<sub>2</sub> (Already balanced)"
+    },
+    {
+      num: 4,
+      eq: "N<sub>2</sub> + O<sub>2</sub> &rarr; NO",
+      hint: "Both N and O have 2 atoms on the left and 1 on the right.",
+      ans: "N<sub>2</sub> + O<sub>2</sub> &rarr; 2NO"
+    },
+    {
+      num: 5,
+      eq: "Fe + HCl &rarr; FeCl<sub>2</sub> + H<sub>2</sub>",
+      hint: "There are 2 Cl and 2 H atoms on the right.",
+      ans: "Fe + 2HCl &rarr; FeCl<sub>2</sub> + H<sub>2</sub>"
+    },
+    {
+      num: 6,
+      eq: "C<sub>2</sub>H<sub>4</sub> + O<sub>2</sub> &rarr; CO<sub>2</sub> + H<sub>2</sub>O",
+      hint: "Balance C (2) and H (4) first, then count total oxygen on the right.",
+      ans: "C<sub>2</sub>H<sub>4</sub> + 3O<sub>2</sub> &rarr; 2CO<sub>2</sub> + 2H<sub>2</sub>O"
+    },
+    {
+      num: 7,
+      eq: "P + O<sub>2</sub> &rarr; P<sub>2</sub>O<sub>5</sub>",
+      hint: "Use the LCM of 2 and 5 (which is 10) to balance oxygen.",
+      ans: "4P + 5O<sub>2</sub> &rarr; 2P<sub>2</sub>O<sub>5</sub>"
+    },
+    {
+      num: 8,
+      eq: "Na<sub>2</sub>CO<sub>3</sub> + HCl &rarr; NaCl + H<sub>2</sub>O + CO<sub>2</sub>",
+      hint: "Start by balancing the 2 sodium atoms on the left.",
+      ans: "Na<sub>2</sub>CO<sub>3</sub> + 2HCl &rarr; 2NaCl + H<sub>2</sub>O + CO<sub>2</sub>"
+    },
+    {
+      num: 9,
+      eq: "Al + O<sub>2</sub> &rarr; Al<sub>2</sub>O<sub>3</sub>",
+      hint: "Use the LCM of 2 and 3 (which is 6) for oxygen.",
+      ans: "4Al + 3O<sub>2</sub> &rarr; 2Al<sub>2</sub>O<sub>3</sub>"
+    },
+    {
+      num: 10,
+      eq: "C<sub>3</sub>H<sub>6</sub> + O<sub>2</sub> &rarr; CO<sub>2</sub> + H<sub>2</sub>O",
+      hint: "Balancing C and H gives 9 oxygen atoms on the right. Multiply everything by 2 to clear the fraction.",
+      ans: "2C<sub>3</sub>H<sub>6</sub> + 9O<sub>2</sub> &rarr; 6CO<sub>2</sub> + 6H<sub>2</sub>O"
+    }
+  ];
+
+  const answeredSet = new Set();
+  const container = document.getElementById("quiz-container");
+  const counterEl = document.getElementById("score-counter");
+
+  questions.forEach((q) => {
+    const div = document.createElement("div");
+    div.className = "quiz-box";
+    div.innerHTML = `
+      <div><strong>Question ${q.num}</strong></div>
+      <div class="equation" style="margin-top:6px;">${q.eq}</div>
+      <div class="btn-group">
+        <button type="button" class="secondary" onclick="toggleEl('hint-${q.num}', false)">Show hint</button>
+        <button type="button" onclick="toggleEl('ans-${q.num}', true, ${q.num})">Show answer</button>
+      </div>
+      <div id="hint-${q.num}" class="reveal-text"><strong>Hint:</strong> ${q.hint}</div>
+      <div id="ans-${q.num}" class="reveal-text"><strong>Answer:</strong> <span style="font-family: Cambria Math, serif; font-weight: bold;">${q.ans}</span></div>
+    `;
+    container.appendChild(div);
+  });
+
+  function toggleEl(id, isAnswer, qNum) {
+    const el = document.getElementById(id);
+    const isHidden = el.style.display === "" || el.style.display === "none";
+    el.style.display = isHidden ? "block" : "none";
+    if (isAnswer && isHidden) {
+      answeredSet.add(qNum);
+      counterEl.textContent = `${answeredSet.size}/10 answered`;
+    }
+  }
+</script>
+
+</body>
+<section id="pagination" class="section-p1">
+<a href="fb.html">1</a>
+
+
+<a href="fb2.html">></i></a>
+<a href="fb500.html">>|</i></a>
+    </section>
+</html>

@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en"><head><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Basic Chemistry - Full Worked Answers | BASIC CHEMX</title><style>
+:root{--bg:#f7f5ef;--card:#fff;--ink:#1e2a32;--muted:#667085;--teal:#0e7c7b;--teal-dark:#0a5e5d;--amber:#f59e0b;--line:#e7e2d6}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.topbar{background:#0f2a2a;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;position:sticky;top:0;z-index:10}
+.hero{max-width:980px;margin:28px auto 0;padding:0 20px}.hero-card{background:linear-gradient(135deg,#0e7c7b,#0a4a4a);color:#fff;border-radius:20px;padding:32px 28px}.hero-card h1{margin:0 0 8px;font-size:34px}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.pill{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600}
+.layout{max-width:980px;margin:20px auto;padding:0 20px 60px;display:grid;grid-template-columns:250px 1fr;gap:20px;align-items:start}
+nav{position:sticky;top:64px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}nav h3{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}nav a{display:block;padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:14px}nav a:hover{background:#eef7f7}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-bottom:20px}
+h2.section-title{background:#0f2a2a;color:#fff;padding:14px 18px;border-radius:12px;font-size:20px}h2.question-title{color:var(--teal-dark);border-left:5px solid var(--teal);padding-left:14px;font-size:22px}h3{font-size:18px;margin:22px 0 8px}
+p{margin:10px 0}ul,ol{margin:10px 0 10px 20px}li{margin:6px 0}
+.callout{border-radius:12px;padding:14px 16px;margin:14px 0}.callout.answer{background:#ecfdf5;border:1px solid #a7f3d0}.callout.note{background:#fffbeb;border:1px solid #fde68a}
+.formula{background:#f1f5f9;border:1px solid #e2e8f0;border-radius:10px;padding:12px 16px;text-align:center;font-size:19px;font-weight:600;margin:12px 0;overflow-x:auto}
+.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 3px}.frac span:first-child{border-bottom:1.5px solid currentColor;padding:0 6px}.frac span:last-child{padding:0 6px}
+.boxed{display:inline-block;background:#fef3c7;border:2px solid var(--amber);padding:2px 10px;border-radius:8px;font-weight:800}
+.table-wrap{overflow-x:auto;margin:14px 0}table{width:100%;border-collapse:collapse;font-size:14.5px}th{background:#0f2a2a;color:#fff;text-align:left;padding:10px 12px}td{padding:10px 12px;border-bottom:1px solid var(--line)}tr:nth-child(even) td{background:#f9fafb}
+.step{font-weight:700;color:var(--teal-dark)}
+.quiz{border:2px dashed var(--teal);background:#f0fdfa}.quiz-q{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}.opt{display:block;width:100%;text-align:left;background:#f8fafc;border:1px solid #e2e8f0;padding:10px 12px;border-radius:10px;margin:6px 0;cursor:pointer;font-size:15px}.opt:hover{border-color:var(--teal)}.opt.correct{background:#dcfce7;border-color:#22c55e}.opt.wrong{background:#fee2e2;border-color:#ef4444}
+#progress{height:10px;background:#e5e7eb;border-radius:999px;overflow:hidden}#progress div{height:100%;background:var(--teal);width:0%}
+.btn{background:var(--teal);color:#fff;border:0;padding:12px 18px;border-radius:999px;font-weight:700;cursor:pointer}.btn.secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+@media(max-width:820px){.layout{grid-template-columns:1fr}nav{position:static}.hero-card h1{font-size:28px}.card{padding:20px}}
+@media print{.topbar,nav,.print{display:none}.layout{display:block}}
+</style>
+<link rel="stylesheet" href="style.css">
+
+</head><body>
+	<section id="pagination" class="section-p1">
+<a href="fb.html">1</a>
+<a href="fb2.html">></i></a>
+<a href="fb500.html">>|</i></a>
+    </section>
+
+<header class="topbar"><b>BASIC CHEMX - BASIC CHEMISTRY</b><span>100 Marks - Full Worked Answers</span></header><div class="hero"><div class="hero-card"><h1>Basic Chemistry - Full Worked Answers</h1><p>Step-by-step answers, explanations and calculations for examination preparation.</p><p>Answer all of Section A and any three questions from Section B. For learning, all questions 1-6 are answered here so you can use them as revision notes.</p><div class="pills"><span class="pill">Section A - Compulsory - 40 marks</span><span class="pill">Section B - Choose 3</span><span class="pill">Calculations - Chromatography - Spectroscopy</span></div></div><div class="print" style="text-align:right;margin:12px 0"><button class="btn secondary" onclick="window.print()">Print / Save as PDF</button></div></div><div class="layout"><nav><h3>Contents</h3><a href="#q1">Q1 - Classification, Distillation &amp; Isotopes</a><a href="#q2">Q2 - Chromatography</a><a href="#q3">Q3 - Spectroscopy &amp; UV-Vis</a><a href="#q4">Q4 - Infrared Spectroscopy</a><a href="#q5">Q5 - Five Spectroscopic Methods</a><a href="#q6">Q6 - Density &amp; Unit Conversions</a><a href="#summary">Final Answer Summary</a><a href="#quiz">Test Your Understanding - Quiz</a></nav><main><div class="card"><h3>BASIC CHEMISTRY – FULL WORKED ANSWERS</h3>
+<p>Document: BASIC CHEMX Total: 100 marks Approach: Step-by-step answers, explanations and calculations for examination preparation.</p>
+<p>The paper instructs you to answer all of Section A and any three questions from Section B. For learning purposes, I have answered all questions (1–6) so that you can use the answers as revision notes.</p>
+<h2 class="section-title">SECTION A – COMPULSORY (40 MARKS)</h2>
+<h2 class="question-title">QUESTION 1</h2>
+<h3>(a) Classification of Metal A</h3>
+<p>(i) Are the observations enough to classify Metal A as an element or compound?</p>
+<div class="callout answer"><strong>Answer:</strong> No. The observations alone are insufficient to establish whether Metal A is an element or a compound.</div>
+<p>Two pieces of evidence:</p>
+<ul><li>Metal A dissolves in nitric acid, indicating that it undergoes a chemical reaction.</li></ul>
+<ul><li>Metal A becomes heavier after prolonged exposure to air, suggesting that it reacts with oxygen to form an oxide.</li></ul>
+<p>Heating makes the reaction faster because increasing temperature generally increases the rate of chemical reactions.</p>
+<p>(ii) Name two further tests needed to confirm the classification.</p>
+<ul><li>Chemical decomposition test: Determine whether the substance can be chemically broken down into simpler substances.</li></ul>
+<ul><li>Chemical composition analysis: Analyse its composition to establish whether it contains one type of element or two or more elements chemically combined.</li></ul>
+<div class="callout note">Remember:</div>
+<ul><li>An element cannot be chemically decomposed into simpler substances.</li></ul>
+<ul><li>A compound can be chemically decomposed into simpler substances.</li></ul>
+<h3>(b) Distillation of a colourless liquid</h3>
+<p>(i) Is the starting liquid a pure substance or a mixture?</p>
+<div class="callout answer"><strong>Answer:</strong> Pure substance.</div>
+<p>(ii) What is the most convincing evidence?</p>
+<div class="callout answer"><strong>Answer:</strong> The temperature remained constant throughout distillation.</div>
+<p>Explanation:</p>
+<p>A pure substance has a fixed boiling point under a given pressure.</p>
+<p>When a pure liquid boils, its temperature remains constant until the boiling process is complete.</p>
+<p>For example, pure water boils at approximately 100°C at standard atmospheric pressure.</p>
+<h3>(c) Change in density of a liquid</h3>
+<p>(i) Is the liquid a pure substance or a mixture?</p>
+<div class="callout answer"><strong>Answer:</strong> The liquid is likely to be a mixture.</div>
+<p>(ii) Explain your answer.</p>
+<p>The liquid was left in an open container overnight, and its density increased.</p>
+<p>One possible explanation is that a more volatile component evaporated, changing the composition of the remaining liquid.</p>
+<p>This can increase its density.</p>
+<p>For example, if a mixture contains two liquids and the less dense component evaporates more readily, the remaining liquid may become denser.</p>
+<div class="callout note">Note: An increase in density alone does not conclusively prove that a substance is a mixture.</div>
+<h3>(d) Analysis of white powder</h3>
+<p>Given:</p>
+<ul><li>Oxygen percentage at the top = 48.2%.</li></ul>
+<ul><li>Oxygen percentage at the bottom = 45.3%.</li></ul>
+<p>(i) Is the powder an element or a compound?</p>
+<div class="callout answer"><strong>Answer:</strong> It cannot be classified conclusively from the oxygen percentages alone.</div>
+<p>Reason: The presence of oxygen suggests that oxygen is present in the samples, but further elemental analysis is needed to establish whether the powder contains one element or several elements chemically combined.</p>
+<p>(ii) Are the contents homogeneous or heterogeneous?</p>
+<div class="callout answer"><strong>Answer:</strong> Heterogeneous.</div>
+<p>Reason:</p>
+<p>The oxygen percentages are different in the two samples.</p>
+<p>48.2\% \≠ 45.3\%</p>
+<p>This indicates that the composition is not uniform throughout the box.</p>
+<p>(iii) Can you be certain that the contents are either a pure substance or a mixture?</p>
+<div class="callout answer"><strong>Answer:</strong> No, not from the information provided.</div>
+<p>Explanation:</p>
+<p>The different oxygen percentages suggest that the contents may be a mixture or that the samples contain different substances.</p>
+<p>However, further chemical analysis is necessary to establish their exact composition.</p>
+<h3>(e) Decomposition of limestone</h3>
+<p>Limestone is calcium carbonate.</p>
+<p>Chemical formula:</p>
+<p>CaCO<sub>3</sub></p>
+<p>When heated:</p>
+<p>CaCO<sub>3</sub> \→ CaO + CO<sub>2</sub></p>
+<p>(i) From the names of the products, where might you find the atoms of each element after the reaction?</p>
+<p>The products are:</p>
+<ul><li>Calcium oxide (CaO).</li></ul>
+<ul><li>Carbon dioxide (CO₂).</li></ul>
+<p>Therefore:</p>
+<div class="table-wrap"><table><thead><tr><th>Element</th><th>Where the atoms are found</th></tr></thead><tbody>
+<tr><td>Calcium (Ca)</td><td>Calcium oxide</td></tr>
+<tr><td>Oxygen (O)</td><td>Both calcium oxide and carbon dioxide</td></tr>
+<tr><td>Carbon (C)</td><td>Carbon dioxide</td></tr>
+</tbody></table></div>
+<p>(ii) How does Dalton's atomic theory explain the Law of Definite Composition?</p>
+<p>The Law of Definite Composition states that a particular compound always contains the same elements in the same fixed proportions by mass.</p>
+<p>Dalton's atomic theory explains this as follows:</p>
+<ul><li>Compounds are formed when atoms of different elements combine.</li></ul>
+<ul><li>Atoms combine in fixed, simple whole-number ratios.</li></ul>
+<ul><li>A particular compound always has the same type and relative number of atoms.</li></ul>
+<ul><li>Therefore, a compound has a fixed chemical composition.</li></ul>
+<p>For example:</p>
+<p>Calcium carbonate always contains calcium, carbon and oxygen in the formula:</p>
+<p>CaCO<sub>3</sub></p>
+<p>(iii) How does Dalton's atomic theory explain the Law of Conservation of Mass?</p>
+<p>Dalton's theory states that atoms are neither created nor destroyed during ordinary chemical reactions.</p>
+<p>They are only rearranged.</p>
+<p>For example:</p>
+<p>CaCO<sub>3</sub> \→ CaO + CO<sub>2</sub></p>
+<p>Before reaction:</p>
+<ul><li>1 calcium atom.</li></ul>
+<ul><li>1 carbon atom.</li></ul>
+<ul><li>3 oxygen atoms.</li></ul>
+<p>After reaction:</p>
+<ul><li>1 calcium atom.</li></ul>
+<ul><li>1 carbon atom.</li></ul>
+<ul><li>3 oxygen atoms.</li></ul>
+<p>The number of each type of atom remains unchanged.</p>
+<p>Therefore, the total mass remains constant.</p>
+<h3>(f) Isotopes of Neon</h3>
+<p>Given:</p>
+<div class="table-wrap"><table><thead><tr><th>Isotope</th><th>Atomic mass</th></tr></thead><tbody>
+<tr><td>Neon isotope 1</td><td>19.99244 u</td></tr>
+<tr><td>Neon isotope 2</td><td>20.99395 u</td></tr>
+<tr><td>Neon isotope 3</td><td>21.99138 u</td></tr>
+</tbody></table></div>
+<p>Average atomic mass:</p>
+<p>20.1797u</p>
+<p>(i) Which isotope is the most abundant in nature? Explain.</p>
+<div class="callout answer"><strong>Answer:</strong> The isotope with atomic mass 19.99244 u.</div>
+<p>Explanation:</p>
+<p>The average atomic mass of neon is 20.1797 u.</p>
+<p>This value is closest to 19.99244 u.</p>
+<p>The average atomic mass is a weighted average based on the relative abundance of each isotope.</p>
+<p>Therefore, the isotope with mass 19.99244 u must be the most abundant.</p>
+<p>Important: The simple arithmetic average of the three isotope masses is not the same as the average atomic mass because isotopes do not occur in equal proportions.</p>
+<p>(ii) Explain why isotopes of different elements can have the same mass number, but isotopes of the same element cannot.</p>
+<p>First understand the meaning of mass number.</p>
+<p>\Mass number=\Protons+\Neutrons</p>
+<p>Different elements can have the same mass number because they have different numbers of protons and neutrons, but their totals can be equal.</p>
+<p>Example:</p>
+<ul><li>Carbon-14: 6 protons + 8 neutrons = 14.</li></ul>
+<ul><li>Nitrogen-14: 7 protons + 7 neutrons = 14.</li></ul>
+<p>They have the same mass number but are different elements.</p>
+<p>However, isotopes of the same element have:</p>
+<ul><li>The same number of protons.</li></ul>
+<ul><li>Different numbers of neutrons.</li></ul>
+<p>Therefore, their mass numbers are different.</p>
+<p>Example:</p>
+<ul><li>Carbon-12: 6 protons + 6 neutrons.</li></ul>
+<ul><li>Carbon-14: 6 protons + 8 neutrons.</li></ul>
+<p>(iii) What advantage does the atomic mass unit have over grams when discussing atomic and subatomic particles?</p>
+<p>The atomic mass unit (u) has several advantages:</p>
+<ul><li>It is a convenient unit for measuring extremely small masses.</li></ul>
+<ul><li>It avoids using very small decimal values in grams.</li></ul>
+<ul><li>It makes comparisons between atoms easier.</li></ul>
+<ul><li>It provides a common standard for expressing atomic masses.</li></ul>
+<p>One atomic mass unit is approximately:</p>
+<p>1u=1.6605\×10<sup>-24</sup>g</p>
+<h3>(g) Other parts of the electromagnetic spectrum</h3>
+<p>The visible spectrum is only a small part of the electromagnetic spectrum.</p>
+<p>Other parts include:</p>
+<p>![EM Spectrum graphic](https://images.openai.com/static-rsc-4/O1lBx9RwrqsA3F5kpxQj4P4fBh4ZZEfBlezgMSO4ZV5ELIcJw-fcIevteZR7cJK8NCvINWbO44d-MXPJUF-4OUV1tS-iCYU4S4MAcwIo6AvIOuYXTJ93kUUjmyBsqv3-yRxj4-ZgAEoSmbytnkk0cbFts3WcTlvYLucfqzIrQ7942g8xahz7Hzaq-Wl7T9mq?purpose=fullsize)</p>
+<ul><li>Radio waves: Used in radio and television communication.</li></ul>
+<ul><li>Microwaves: Used in microwave ovens and communication systems.</li></ul>
+<ul><li>Infrared radiation: Used in thermal imaging and infrared spectroscopy.</li></ul>
+<ul><li>Ultraviolet radiation: Used in forensic examination of certain materials and fluorescence.</li></ul>
+<ul><li>X-rays: Used in medical imaging and forensic examination of skeletal structures.</li></ul>
+<ul><li>Gamma rays: High-energy electromagnetic radiation produced by nuclear processes.</li></ul>
+<h2 class="section-title">SECTION B</h2>
+<h2 class="question-title">QUESTION 2 – CHROMATOGRAPHY (20 MARKS)</h2>
+<h3>(i) Explain the two classifications of chromatographic methods based on the physical means by which the stationary and mobile phases are brought into contact. (6 marks)</h3>
+<p>There are two main classifications:</p>
+<ol><li>Column chromatography</li></ol>
+<p>![Sắc ký cột và nguyên tắc, kỹ thuật triển khai sắc ký cột - Techtra](https://images.openai.com/static-rsc-4/pLG5eoRWD5S2pe50aEpFQGKBcvYhc7vlJca6fG7U7QyzpX9STuffKz4mDFTx5oVaA2riVukztvnRAHq0iB81yK8nzYLP2D7WyIlpM9CtywrVt8PGIscaKnqy-lpeKOzk5yz5BJuJKZZIlAao6q58P4yBDW2jtpEyPVoLegTVuGO-VHlF1lho1z7Oxf6nvqw1?purpose=fullsize)</p>
+<ul><li>The stationary phase is packed inside a column.</li></ul>
+<ul><li>The mobile phase moves through the column.</li></ul>
+<ul><li>The sample is introduced into the column.</li></ul>
+<ul><li>Different components travel at different speeds.</li></ul>
+<ul><li>The components separate as they move through the column.</li></ul>
+<p>Example: Gas chromatography.</p>
+<ol><li>Planar chromatography</li></ol>
+<p>![Thin-Layer Chromatography (TLC) is a simple, fast analytical technique for separating and identifying chemical mixture | Gamatrain](https://images.openai.com/static-rsc-4/0bdOyLpq8ZW4nS193IIhqrkGSsgRwfKxRFf-hm8X9fludQ7YNbFWbP8g8E8BSfTFHh0YTayuJNc8<sub>g</sub>EpAWP<sub>f</sub>T1En1NZ9C8lE0UafpFJzTTx6khW<sub>t</sub>3Rxd-R-j02OJQbV0gQZTepCiK770FRcZSrQWsTO_-n138MbZ-Fz1LkMs8PyM<sub>O</sub>FRrygHGxBMFTLqMY?purpose=fullsize)</p>
+<ul><li>The stationary phase is spread over a flat surface.</li></ul>
+<ul><li>The mobile phase moves across the surface.</li></ul>
+<ul><li>The sample separates into different spots.</li></ul>
+<ul><li>Components travel different distances depending on their attraction to the two phases.</li></ul>
+<p>Examples:</p>
+<ul><li>Thin-layer chromatography (TLC).</li></ul>
+<ul><li>Paper chromatography.</li></ul>
+<h3>(ii) List the three general categories of chromatography based on the mobile and stationary phases. (3 marks)</h3>
+<ul><li>Gas chromatography (GC).</li></ul>
+<ul><li>Liquid chromatography (LC).</li></ul>
+<ul><li>Supercritical fluid chromatography (SFC).</li></ul>
+<h3>(iii) List specific methods used by the three general categories. (7 marks)</h3>
+<ol><li>Gas chromatography</li></ol>
+<ul><li>Gas-liquid chromatography (GLC).</li></ul>
+<ul><li>Gas-solid chromatography (GSC).</li></ul>
+<ol><li>Liquid chromatography</li></ol>
+<ul><li>Liquid-liquid chromatography.</li></ul>
+<ul><li>Liquid-solid chromatography.</li></ul>
+<ul><li>Ion-exchange chromatography.</li></ul>
+<ul><li>Size-exclusion chromatography.</li></ul>
+<ol><li>Supercritical fluid chromatography</li></ol>
+<p>\- Supercritical fluid chromatography using a supercritical mobile phase, commonly carbon dioxide.</p>
+<h3>(iv) What are the stationary phases used in the specific methods? (4 marks)</h3>
+<div class="table-wrap"><table><thead><tr><th>Chromatographic method</th><th>Stationary phase</th></tr></thead><tbody>
+<tr><td>Gas-liquid chromatography</td><td>Non-volatile liquid coated on a solid support</td></tr>
+<tr><td>Gas-solid chromatography</td><td>Solid adsorbent such as silica or activated carbon</td></tr>
+<tr><td>Liquid-liquid chromatography</td><td>Liquid immobilised on a solid support</td></tr>
+<tr><td>Liquid-solid chromatography</td><td>Solid adsorbent such as silica gel or alumina</td></tr>
+<tr><td>Ion-exchange chromatography</td><td>Ion-exchange resin</td></tr>
+<tr><td>Size-exclusion chromatography</td><td>Porous gel beads</td></tr>
+</tbody></table></div>
+<p>Forensic application of chromatography</p>
+<p>Chromatography is important in forensic science because it can help:</p>
+<ul><li>Separate components of unknown substances.</li></ul>
+<ul><li>Identify drugs and poisons.</li></ul>
+<ul><li>Analyse inks in questioned documents.</li></ul>
+<ul><li>Examine paint samples.</li></ul>
+<ul><li>Analyse explosive residues.</li></ul>
+<ul><li>Detect chemical substances in biological samples.</li></ul>
+<h2 class="question-title">QUESTION 3 – SPECTROSCOPY (20 MARKS)</h2>
+<h3>(a) What are the applications of spectroscopy in forensic science? (10 marks)</h3>
+<p>Spectroscopy is an analytical technique that studies how electromagnetic radiation interacts with matter.</p>
+<p>It helps forensic scientists identify unknown substances.</p>
+<p>Ten applications:</p>
+<ul><li>Drug identification: Identifying illegal drugs and pharmaceutical substances.</li></ul>
+<ul><li>Toxicology: Detecting and analysing toxic substances.</li></ul>
+<ul><li>Paint analysis: Comparing paint recovered from crime scenes with reference samples.</li></ul>
+<ul><li>Glass analysis: Examining the chemical composition of glass fragments.</li></ul>
+<ul><li>Ink examination: Analysing inks in questioned documents.</li></ul>
+<ul><li>Fibre analysis: Identifying synthetic and natural fibres.</li></ul>
+<ul><li>Gunshot residue analysis: Characterising elements present in suspected gunshot residue.</li></ul>
+<ul><li>Body-fluid analysis: Supporting the identification of biological materials.</li></ul>
+<ul><li>Explosive residue analysis: Identifying chemical components in explosive residues.</li></ul>
+<ul><li>Unknown substance identification: Determining the chemical composition of recovered materials.</li></ul>
+<h3>(b) Explain the instrumentation of a Double-Beam-in-Space UV-Vis Spectrometer. (10 marks)</h3>
+<h3>1\. What is UV-Visible spectroscopy?</h3>
+<p>UV-Visible spectroscopy is an analytical technique that measures the absorption of ultraviolet and visible light by a substance.</p>
+<p>It is useful for determining the concentration of certain substances and studying their chemical properties.</p>
+<h3>2\. Labelled diagram</h3>
+<p>![File:Schematic of UV- visible spectrophotometer-en.svg - Wikimedia Commons](https://images.openai.com/static-rsc-4/L1ItOFOWHS3u<sub>e</sub>FnoX15RFBKqy9xZM3Lzrr9uchqcK9FrzNDM-Iyc6kbT9eId6-Uoi-FKy72rBlt9CCdzTbTi7HjY8hwglOB8RuJ<sub>q</sub>6ICoI-g8JZjPb3B8Jvstv58QJ1l30rq3rxUYyh1LtO<sub>E</sub>0HRPJee1RhslHi5SSrWqyIyOKpApN8ip9tFtTXUudDPxcS?purpose=fullsize)</p>
+<h3>3\. Components and their functions</h3>
+<ol><li>Light source</li></ol>
+<p>Produces electromagnetic radiation.</p>
+<p>Common sources include:</p>
+<ul><li>Deuterium lamp: ultraviolet radiation.</li></ul>
+<ul><li>Tungsten-halogen lamp: visible radiation.</li></ul>
+<ol><li>Entrance slit</li></ol>
+<p>Allows a narrow beam of light to enter the monochromator.</p>
+<ol><li>Monochromator</li></ol>
+<p>Separates light into different wavelengths.</p>
+<p>It commonly contains a prism or diffraction grating.</p>
+<ol><li>Beam splitter</li></ol>
+<p>Divides the selected light into two separate beams.</p>
+<ol><li>Sample cell</li></ol>
+<p>Contains the substance being analysed.</p>
+<p>The sample absorbs some of the incoming light.</p>
+<ol><li>Reference cell</li></ol>
+<p>Contains the blank or reference solution.</p>
+<p>It provides a comparison for the sample measurement.</p>
+<ol><li>Detectors</li></ol>
+<p>Measure the intensity of the light reaching them.</p>
+<ol><li>Signal processor</li></ol>
+<p>Processes the electrical signals received from the detectors.</p>
+<ol><li>Display or computer</li></ol>
+<p>Displays the absorbance or transmittance results.</p>
+<h3>4\. How the instrument works step by step</h3>
+<ul><li>The light source produces UV and visible radiation.</li></ul>
+<ul><li>Light enters the monochromator.</li></ul>
+<ul><li>The monochromator selects a particular wavelength.</li></ul>
+<ul><li>The beam splitter divides the light into two beams.</li></ul>
+<ul><li>One beam passes through the sample.</li></ul>
+<ul><li>The other beam passes through the reference.</li></ul>
+<ul><li>The detectors measure the transmitted light.</li></ul>
+<ul><li>The instrument compares the two signals.</li></ul>
+<ul><li>The computer calculates absorbance.</li></ul>
+<ul><li>The result is displayed.</li></ul>
+<h3>Important formula</h3>
+<p>Beer-Lambert law:</p>
+<p>A=varepsilon lc</p>
+<p>Where:</p>
+<ul><li>= Absorbance.</li></ul>
+<ul><li>= Molar absorptivity.</li></ul>
+<ul><li>= Path length.</li></ul>
+<ul><li>= Concentration.</li></ul>
+<p>Forensic importance: The instrument can help determine the concentration of an absorbing substance in a laboratory sample.</p>
+<h2 class="question-title">QUESTION 4 – INFRARED SPECTROSCOPY (20 MARKS)</h2>
+<h3>(a) List forms of forensic evidence that can be identified using IR. (6 marks)</h3>
+<p>Infrared spectroscopy can assist in identifying:</p>
+<ul><li>Paint samples.</li></ul>
+<ul><li>Fibres and textiles.</li></ul>
+<ul><li>Plastics and polymers.</li></ul>
+<ul><li>Drugs and pharmaceutical substances.</li></ul>
+<ul><li>Adhesives and glues.</li></ul>
+<ul><li>Explosive residues and other chemical materials.</li></ul>
+<h3>(b) Explain the advantages of using IR in forensic science laboratories. (6 marks)</h3>
+<ol><li>Identification of unknown substances</li></ol>
+<p>IR produces characteristic absorption patterns that help identify substances.</p>
+<ol><li>Rapid analysis</li></ol>
+<p>Many samples can be examined relatively quickly.</p>
+<ol><li>Small sample requirements</li></ol>
+<p>Some IR techniques require only a small amount of material.</p>
+<ol><li>Non-destructive analysis</li></ol>
+<p>Certain IR methods, particularly ATR-FTIR, can analyse samples with little or no preparation and may preserve the sample.</p>
+<ol><li>Chemical fingerprinting</li></ol>
+<p>Each substance can produce a characteristic infrared spectrum.</p>
+<ol><li>Wide application</li></ol>
+<p>IR can be used to examine polymers, fibres, paints, drugs and other materials.</p>
+<h3>(c) How can forensic laboratories overcome the limitations of IR? (8 marks)</h3>
+<div class="table-wrap"><table><thead><tr><th>Limitation</th><th>Possible solution</th></tr></thead><tbody>
+<tr><td>1. Overlapping absorption peaks</td><td>Use spectral databases and advanced computer analysis</td></tr>
+<tr><td>2. Mixtures produce complex spectra</td><td>Separate components using chromatography before analysis</td></tr>
+<tr><td>3. Water may interfere with some IR measurements</td><td>Use suitable sampling methods and controlled conditions</td></tr>
+<tr><td>4. Some substances have weak IR absorption</td><td>Use more sensitive techniques or alternative analytical methods</td></tr>
+<tr><td>5. Contamination affects results</td><td>Use clean equipment and appropriate sample handling</td></tr>
+<tr><td>6. Reference spectra may be unavailable</td><td>Develop and maintain reliable reference libraries</td></tr>
+<tr><td>7. Sample preparation can affect results</td><td>Use validated and appropriate preparation procedures</td></tr>
+<tr><td>8. IR alone may not conclusively identify a substance</td><td>Confirm results using complementary techniques such as Raman spectroscopy or mass spectrometry</td></tr>
+</tbody></table></div>
+<p>Examination tip: When asked how to overcome limitations, always mention both the limitation and the corresponding solution.</p>
+<h2 class="question-title">QUESTION 5 – SPECTROSCOPIC METHODS (20 MARKS)</h2>
+<h3>(a) List and briefly explain five different spectroscopic methods of analysis. (10 marks)</h3>
+<h3>1\. UV-Visible spectroscopy</h3>
+<p>![Analytical Testing Lab | Global Quality Testing](https://images.openai.com/static-rsc-4/NkeyxJBJ3QHf3sCQ5MZul6bPmN4JIfTGhYQ9BI2DCEt1JxhXUFCVkQEv65xgWmQxte8Kmf<sub>P</sub>tPokahVsniHPa9q<sub>5</sub><sub>I</sub>fBxODCeFPxzIJ0SJCajwJUlzLtW3NTxfK2HFHBcOaCh2LN-AdS7B<sub>t</sub>MhaIPgWXJ<sub>f</sub><sub>r</sub>LpCcB7KetuNReXnOUm19s4RfYju26JOg66?purpose=fullsize)</p>
+<ul><li>Uses ultraviolet and visible radiation.</li></ul>
+<ul><li>Measures the absorption of light by substances.</li></ul>
+<ul><li>Helps determine the concentration of certain compounds.</li></ul>
+<p>Forensic application: Analysis of drugs and chemical substances.</p>
+<h3>2\. Infrared spectroscopy (IR)</h3>
+<p>![](https://images.openai.com/static-rsc-4/9oUO2woYP-D3sFaulOoLXOdnAA6EDXDJ3sS95e<sub>3</sub>zArb9v4ZneW09fLCL<sub>y</sub>Ci1JwmBPZJCN6kcze6NW09nT1KHH7C7eD7HLWFhE4qOyVZaOYRZ8BI6CMB90evfjtklKOPtXWpEnJ0219zgcDbqN-gdlcC7ulWMKb<sub>7</sub>NF6U87xxopaw6rVEL4DHqVgIR8dqRJ?purpose=fullsize)</p>
+<ul><li>Uses infrared radiation.</li></ul>
+<ul><li>Measures molecular vibrations.</li></ul>
+<ul><li>Helps identify functional groups and chemical compounds.</li></ul>
+<p>Forensic application: Identification of fibres, paints and polymers.</p>
+<h3>3\. Atomic Absorption Spectroscopy (AAS)</h3>
+<p>![Atomic absorption spectroscopy (aas) | PPTX](https://images.openai.com/static-rsc-4/go<sub>5</sub>1xBzpVGrZhwZYbZ2aexzOpJ5vDWU3ziWK3dSA50yPqrweDZwmK1QTzbVhz3i<sub>V</sub>ZVcavLmXn-dZAI5ZGlEn-BdkTSXEdaMlu<sub>l</sub>AYUjn7bxs3rBFDJDX26Xu3i-i1pF8kZbp4vVF5z5O<sub>3</sub>W7PL9XYBBaFilSbgz9ZVsW-peiWYFWpE8JWkiMJDG9eSk4JC?purpose=fullsize)</p>
+<ul><li>Measures the absorption of light by free atoms.</li></ul>
+<ul><li>Commonly used to determine the concentration of metals.</li></ul>
+<ul><li>Useful for detecting trace metal elements.</li></ul>
+<p>Forensic application: Analysis of metals in forensic samples.</p>
+<h3>4\. Nuclear Magnetic Resonance (NMR) spectroscopy</h3>
+<p>![NMR Spectroscopy - Meaning, Principle, Applications, FAQs](https://images.openai.com/static-rsc-4/N-NW5Dhu-ljah5mTvgw2UgJDuIYQeyWAKBuq6C0pTYXhY8NaTfsalHCKLYHgXte02y2fH2GE9asEBaz65w0ZS0jEVvneEV1ZKtwISQRxJClrvXl5VHj-WsYNECOn4xa60UkcifJ<sub>a</sub>zh3I-3YsPZseG0k9bG8CvjcEEmn5auoAP9v79AUFB7jHFG1B8oZhyVl?purpose=fullsize)</p>
+<ul><li>Uses strong magnetic fields and radiofrequency radiation.</li></ul>
+<ul><li>Studies the behaviour of certain atomic nuclei.</li></ul>
+<ul><li>Helps determine molecular structure.</li></ul>
+<p>Forensic application: Identification and structural examination of unknown chemical substances.</p>
+<h3>5\. Raman spectroscopy</h3>
+<p>![STRam | Metrohm](https://images.openai.com/static-rsc-4/1XgMqNCc16rGNXifx1Ocqcs7zK1Sn<sub>H</sub>ZQ7IEGn8rD9X1WW5sre1f1POss-OaXSXH2Bkvcio5dSsaF9S2Mjr1pxjmde-2AxlxveYYQoLVZeStgCGcvSxw5CFmTBXBG5EzlZl2rpeM1EdJGMcHBYS77kod0oYMinihOgQ6zAoVYBz<sub>l</sub>0WugWfB8Aj8qcuEfuGB?purpose=fullsize)</p>
+<ul><li>Uses laser light.</li></ul>
+<ul><li>Measures inelastic scattering of light.</li></ul>
+<ul><li>Produces characteristic molecular information.</li></ul>
+<p>Forensic application: Identification of drugs, pigments, minerals and other trace materials.</p>
+<h3>(b) Explain some limitations of Infrared Spectroscopy in forensic science. (10 marks)</h3>
+<ol><li>Overlapping peaks: Different substances may produce absorption bands in similar regions, making identification difficult.</li></ol>
+<ol><li>Mixture interference: A sample containing several compounds may produce a complicated spectrum.</li></ol>
+<ol><li>Water interference: Water absorbs infrared radiation in important spectral regions.</li></ol>
+<ol><li>Limited sensitivity: Some substances may be present in concentrations too low for reliable detection using a particular IR setup.</li></ol>
+<ol><li>Sample preparation: Certain samples require preparation that may affect their original composition.</li></ol>
+<ol><li>Reference library limitations: An unknown substance may not be represented in the available spectral database.</li></ol>
+<ol><li>Contamination: Foreign materials can interfere with the spectrum.</li></ol>
+<ol><li>Limited structural information: IR may identify functional groups without establishing the complete molecular structure.</li></ol>
+<ol><li>Sample heterogeneity: An unrepresentative sample may produce misleading results.</li></ol>
+<ol><li>Need for confirmation: Similar compounds may have similar spectra, so additional analytical techniques may be required.</li></ol>
+<h2 class="question-title">QUESTION 6 – DENSITY AND UNIT CONVERSIONS (20 MARKS)</h2>
+<p>This question is very important because it tests mathematical calculations used in chemistry and forensic science.</p>
+<p>First, understand the three main formulas.</p>
+<h3>Important formulas</h3>
+<ol><li>Density</li></ol>
+<div class="formula">D=\<span class="frac"><span>m</span><span>V</span></span></div>
+<ol><li>Mass</li></ol>
+<div class="formula">m=D\× V</div>
+<ol><li>Volume</li></ol>
+<div class="formula">V=\<span class="frac"><span>m</span><span>D</span></span></div>
+<p>Where:</p>
+<ul><li>= Density.</li></ul>
+<ul><li>= Mass.</li></ul>
+<ul><li>= Volume.</li></ul>
+<h3>(a) Aluminium cans (6 marks)</h3>
+<p>Question:</p>
+<p>The density of aluminium is 2.7 g/cm³. A student collects 126 empty aluminium cans. If there are 21 cans per pound, how many cubic centimetres and grams of aluminium does the student have?</p>
+<p class="step">Step 1: Write down the given information.</p>
+<ul><li>Number of cans = 126.</li></ul>
+<ul><li>21 cans = 1 pound.</li></ul>
+<ul><li>Density = 2.7 g/cm³.</li></ul>
+<p class="step">Step 2: Calculate the weight in pounds.</p>
+<div class="formula">\Weight=\<span class="frac"><span>\Number of cans</span><span>\Cans per pound</span></span></div>
+<p>Substitute:</p>
+<div class="formula">=\<span class="frac"><span>126</span><span>21</span></span>=6\ pounds</div>
+<p class="step">Step 3: Convert pounds into grams.</p>
+<div class="callout note">Remember:</div>
+<p>1\ pound=453.592\ g</p>
+<p>Therefore:</p>
+<p>6\×453.592=2721.552\ g</p>
+<p class="step">Step 4: Calculate the volume.</p>
+<p>Formula:</p>
+<div class="formula">V=\<span class="frac"><span>m</span><span>D</span></span></div>
+<p>Substitute:</p>
+<div class="formula">V=\<span class="frac"><span>2721.552</span><span>2.7</span></span>V=1007.98\ cm<sup>3Final</sup> answers</div>
+<ul><li>Mass = 2721.55 g</li></ul>
+<ul><li>Volume = 1007.98 cm³</li></ul>
+<h3>(b) Mass of rubbing alcohol (4 marks)</h3>
+<p>Question:</p>
+<p>Determine the mass of 2.0 L of rubbing alcohol, which has a density of 0.786 g/mL.</p>
+<p class="step">Step 1: Write down the given information.</p>
+<ul><li>Volume = 2.0 L.</li></ul>
+<ul><li>Density = 0.786 g/mL.</li></ul>
+<ul><li>Mass = ?</li></ul>
+<p class="step">Step 2: Convert litres into millilitres.</p>
+<div class="callout note">Remember:</div>
+<p>1L=1000mL</p>
+<p>Therefore:</p>
+<p>2.0\×1000=2000mL</p>
+<p class="step">Step 3: Write the formula.</p>
+<div class="formula">m=D\× V</div>
+<p class="step">Step 4: Substitute the values.</p>
+<div class="formula">m=0.786\×2000m=1572gFinal answer\<span class="boxed">m=1572g</span></div>
+<h3>(c) Calculate the density of benzene (6 marks)</h3>
+<p>Question:</p>
+<p>166 g of benzene fills a graduated cylinder to the 188 mL mark. Calculate its density.</p>
+<p class="step">Step 1: Write down the given information.</p>
+<ul><li>Mass = 166 g.</li></ul>
+<ul><li>Volume = 188 mL.</li></ul>
+<ul><li>Density = ?</li></ul>
+<p class="step">Step 2: Write the formula.</p>
+<div class="formula">D=\<span class="frac"><span>m</span><span>V</span></span></div>
+<p class="step">Step 3: Substitute the values.</p>
+<div class="formula">D=\<span class="frac"><span>166</span><span>188</span></span></div>
+<p class="step">Step 4: Divide.</p>
+<div class="formula">D=0.8829787</div>
+<p>Round off:</p>
+<div class="formula">D=0.883g/mLFinal answer\<span class="boxed">D=0.883g/mL</span></div>
+<h3>(d) Calculate the density of air (4 marks)</h3>
+<p>Question:</p>
+<p>Calculate the density of air if the mass of 15.7 L is 18.6 g.</p>
+<p class="step">Step 1: Write down the given information.</p>
+<ul><li>Mass = 18.6 g.</li></ul>
+<ul><li>Volume = 15.7 L.</li></ul>
+<ul><li>Density = ?</li></ul>
+<p class="step">Step 2: Write the formula.</p>
+<div class="formula">D=\<span class="frac"><span>m</span><span>V</span></span></div>
+<p class="step">Step 3: Substitute the values.</p>
+<div class="formula">D=\<span class="frac"><span>18.6</span><span>15.7</span></span></div>
+<p class="step">Step 4: Divide.</p>
+<div class="formula">D=1.1847</div>
+<p>Round off:</p>
+<div class="formula">D=1.18g/LFinal answer\<span class="boxed">D=1.18g/L</span></div>
+<h3>FINAL ANSWER SUMMARY</h3>
+<div class="table-wrap"><table><thead><tr><th>Question</th><th>Answer</th></tr></thead><tbody>
+<tr><td>1(a)</td><td>Observations insufficient to classify Metal A</td></tr>
+<tr><td>1(b)</td><td>Pure substance</td></tr>
+<tr><td>1(c)</td><td>Likely mixture</td></tr>
+<tr><td>1(d)</td><td>Heterogeneous contents; further analysis needed</td></tr>
+<tr><td>1(e)</td><td>Law of definite composition and conservation of mass</td></tr>
+<tr><td>1(f)</td><td>Neon isotope 19.99244 u</td></tr>
+<tr><td>1(g)</td><td>Radio, microwave, infrared, UV, X-rays, gamma rays</td></tr>
+<tr><td>2</td><td>Chromatography</td></tr>
+<tr><td>3</td><td>Spectroscopy and UV-Vis</td></tr>
+<tr><td>4</td><td>Infrared spectroscopy</td></tr>
+<tr><td>5</td><td>Five spectroscopic methods</td></tr>
+<tr><td>6(a)</td><td>2721.55 g; 1007.98 cm³</td></tr>
+<tr><td>6(b)</td><td>1572 g</td></tr>
+<tr><td>6(c)</td><td>0.883 g/mL</td></tr>
+<tr><td>6(d)</td><td>1.18 g/L</td></tr>
+</tbody></table></div>
+<h3>EXAM REVISION: TEST YOUR UNDERSTANDING</h3>
+<p>Try these five questions without looking at the answers above.</p>
+<p>Chemistry practice quiz</p>
+<p>0/5 answered</p>
+<ol><li>Which formula is used to calculate density?</li></ol>
+<p>Mass × Volume</p>
+<p>Mass ÷ Volume</p>
+<p>Volume ÷ Mass</p>
+<p>Mass + Volume</p>
+<ol><li>What is the SI unit of mass?</li></ol>
+<p>Metre</p>
+<p>Litre</p>
+<p>Kilogram</p>
+<p>Newton</p>
+<ol><li>Which chromatography method uses a flat stationary phase?</li></ol>
+<p>Column chromatography</p>
+<p>Planar chromatography</p>
+<p>Gas chromatography</p>
+<p>Supercritical chromatography</p>
+<ol><li>Which spectroscopy technique uses infrared radiation?</li></ol>
+<p>NMR</p>
+<p>AAS</p>
+<p>IR spectroscopy</p>
+<p>UV spectroscopy</p>
+<ol><li>What happens to atoms during an ordinary chemical reaction?</li></ol>
+<p>They disappear</p>
+<p>They are created</p>
+<p>They are rearranged</p>
+<p>They become massless</p>
+<p>Mark my answers</p>
+<p>I can also teach you the entire BASIC CHEMX paper topic by topic, starting from the fundamentals, with additional worked examples and examination questions.</p></div><section class="card quiz" id="quiz"><h2>Exam Revision: Test Your Understanding</h2><p>Try these five questions without looking at the answers above.</p><div id="progress"><div id="bar"></div></div><p id="score">0 / 5 answered</p><div id="quizBox"></div><button class="btn" onclick="markQuiz()">Mark my answers</button> <button class="btn secondary" onclick="resetQuiz()">Reset</button><p id="result"></p></section><footer style="text-align:center;color:var(--muted);font-size:13px;padding:20px">BASIC CHEMX - Basic Chemistry - Practise the calculations without looking, then check.</footer></main></div><script>
+const quiz=[{q:"Which formula is used to calculate density?",opts:["Mass x Volume","Mass / Volume","Volume / Mass","Mass + Volume"],ans:1},{q:"What is the SI unit of mass?",opts:["Metre","Litre","Kilogram","Newton"],ans:2},{q:"Which chromatography method uses a flat stationary phase?",opts:["Column chromatography","Planar chromatography","Gas chromatography","Supercritical chromatography"],ans:1},{q:"Which spectroscopy technique uses infrared radiation?",opts:["NMR","AAS","IR spectroscopy","UV spectroscopy"],ans:2},{q:"What happens to atoms during an ordinary chemical reaction?",opts:["They disappear","They are created","They are rearranged","They become massless"],ans:2}];
+let picked=[null,null,null,null,null];
+function render(){document.getElementById('quizBox').innerHTML=quiz.map(function(it,i){return '<div class="quiz-q"><b>'+(i+1)+'. '+it.q+'</b>'+it.opts.map(function(o,j){return '<button class="opt" data-q="'+i+'" data-o="'+j+'" onclick="pick('+i+','+j+',this)">'+o+'</button>'}).join('')+'</div>'}).join('');}
+function pick(i,j,el){picked[i]=j;var btns=el.parentElement.querySelectorAll('.opt');btns.forEach(function(b){b.style.background='';});el.style.background='#dbeafe';update();}
+function update(){var n=picked.filter(function(x){return x!==null}).length;document.getElementById('score').textContent=n+' / 5 answered';document.getElementById('bar').style.width=(n/5*100)+'%';}
+function markQuiz(){var correct=0;quiz.forEach(function(it,i){var btns=document.querySelectorAll('[data-q="'+i+'"]');btns.forEach(function(b){b.disabled=true});if(picked[i]===it.ans){correct++;btns[it.ans].classList.add('correct');}else if(picked[i]!==null){btns[picked[i]].classList.add('wrong');btns[it.ans].classList.add('correct');}else{btns[it.ans].classList.add('correct');}});document.getElementById('result').innerHTML='<strong>You scored '+correct+' / 5</strong> - '+(correct===5?'Excellent! You have mastered the basics.':correct>=3?'Good work - revise the ones you missed above.':'Keep revising - re-read Q1, Q2 and Q4, then try again.');}
+function resetQuiz(){picked=[null,null,null,null,null];render();update();document.getElementById('result').textContent='';}
+render();
+document.querySelectorAll('h2').forEach(function(h){var t=h.textContent;if(t.indexOf('QUESTION 1')>-1)h.id='q1';if(t.indexOf('QUESTION 2')>-1)h.id='q2';if(t.indexOf('QUESTION 3')>-1)h.id='q3';if(t.indexOf('QUESTION 4')>-1)h.id='q4';if(t.indexOf('QUESTION 5')>-1)h.id='q5';if(t.indexOf('QUESTION 6')>-1)h.id='q6';if(t.indexOf('FINAL ANSWER')>-1)h.id='summary';});
+</script><script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script>
+	<section id="pagination" class="section-p1">
+<a href="fb.html">1</a>
+<a href="fb2.html">></i></a>
+<a href="fb500.html">>|</i></a>
+    </section>
+
+
+</body></html>

@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FSI105 – Crime Scene Management and Photography | Examination Revision Mind Map</title>
+<style>
+  :root {
+    --primary: #1e3a5f;
+    --secondary: #2b5b84;
+    --accent: #d97706;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --highlight-bg: #fef3c7;
+    --highlight-border: #f59e0b;
+    --section-badge: #e0f2fe;
+    --section-badge-text: #0369a1;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    padding: 20px;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #ffffff;
+    padding: 32px 28px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(30, 58, 95, 0.15);
+  }
+
+  header h1 {
+    font-size: 1.85rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    letter-spacing: -0.02em;
+  }
+
+  header h2 {
+    font-size: 1.15rem;
+    font-weight: 500;
+    opacity: 0.9;
+    margin-bottom: 14px;
+  }
+
+  .study-tip {
+    background: rgba(255, 255, 255, 0.14);
+    border-left: 4px solid #fbbf24;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+
+  nav.toc {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 28px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+  }
+
+  nav.toc h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+
+  .toc-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .toc-links a {
+    text-decoration: none;
+    background: var(--bg);
+    color: var(--primary);
+    border: 1px solid var(--border);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+
+  .toc-links a:hover {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+  }
+
+  .section-divider {
+    display: inline-block;
+    background: var(--section-badge);
+    color: var(--section-badge-text);
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin: 24px 0 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .question-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 26px;
+    margin-bottom: 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  }
+
+  .question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+  }
+
+  .question-header h2 {
+    font-size: 1.35rem;
+    color: var(--primary);
+  }
+
+  .marks-badge {
+    background: var(--primary);
+    color: #ffffff;
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+
+  .definition-box {
+    background: #f1f5f9;
+    border-left: 4px solid var(--secondary);
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-weight: 500;
+  }
+
+  .memory-box {
+    background: var(--highlight-bg);
+    border: 1px solid var(--highlight-border);
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-top: 18px;
+    font-size: 0.95rem;
+  }
+
+  .memory-box strong {
+    color: #b45309;
+  }
+
+  .note-box {
+    background: #f8fafc;
+    border: 1px dashed #94a3b8;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-top: 16px;
+    font-size: 0.9rem;
+    color: #475569;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+
+  .sub-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+
+  .sub-card h3, .sub-card h4 {
+    color: var(--secondary);
+    font-size: 1.02rem;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 4px;
+  }
+
+  h3.sub-heading {
+    font-size: 1.12rem;
+    color: var(--secondary);
+    margin: 20px 0 10px;
+  }
+
+  ul {
+    padding-left: 20px;
+    margin-bottom: 6px;
+  }
+
+  li {
+    margin-bottom: 4px;
+    font-size: 0.94rem;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 0.94rem;
+  }
+
+  th, td {
+    border: 1px solid var(--border);
+    padding: 10px 14px;
+    text-align: left;
+  }
+
+  th {
+    background-color: var(--primary);
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  tr:nth-child(even) td {
+    background-color: #f8fafc;
+  }
+
+  .diagram-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-top: 12px;
+  }
+
+  .diagram-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    text-align: center;
+  }
+
+  .diagram-card svg {
+    width: 100%;
+    max-width: 180px;
+    height: 140px;
+    margin: 8px auto;
+    display: block;
+  }
+
+  .diagram-card h4 {
+    color: var(--primary);
+    margin-bottom: 4px;
+    font-size: 0.98rem;
+  }
+
+  .diagram-card ul {
+    text-align: left;
+    margin-top: 8px;
+  }
+
+  .master-map {
+    background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+    border: 2px solid var(--primary);
+  }
+
+  .advice-card {
+    background: #ecfdf5;
+    border: 1px solid #10b981;
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin-bottom: 28px;
+  }
+
+  .advice-card h2 {
+    color: #065f46;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+  }
+
+  .advice-card ul li {
+    color: #064e3b;
+  }
+
+  @media print {
+    body {
+      background: #ffffff;
+      padding: 0;
+    }
+    .question-card, header, .advice-card {
+      box-shadow: none;
+      break-inside: avoid;
+    }
+    nav.toc {
+      display: none;
+    }
+  }
+</style>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="pagination" class="section-p1">
+<a href="fb.html">1</a>
+
+
+<a href="fb2.html">></i></a>
+<a href="fb500.html">>|</i></a>
+    </section>
+
+<div class="container">
+  <header>
+    <h1>FSI105 – CRIME SCENE MANAGEMENT AND PHOTOGRAPHY</h1>
+    <h2>EXAMINATION REVISION MIND MAP</h2>
+    <div class="study-tip">
+      <strong>Study technique:</strong> Memorise the keywords, then expand each point into explanations during the examination.
+    </div>
+  </header>
+
+  <nav class="toc">
+    <h3>Quick Navigation</h3>
+    <div class="toc-links">
+      <a href="#q1-i">Q1 (i): Crime Scene Management</a>
+      <a href="#q1-ii">Q1 (ii): Crime Scene Photography</a>
+      <a href="#q2">Q2: Road Traffic &amp; Search Methods</a>
+      <a href="#q3">Q3: Forensic Science Directorate</a>
+      <a href="#q4">Q4: Murder Scene Scenario</a>
+      <a href="#q5">Q5: Limitations of Single Evidence</a>
+      <a href="#q6">Q6: Arson Investigation</a>
+      <a href="#master-map">Master Memory Map</a>
+      <a href="#exam-advice">Final Exam Advice</a>
+    </div>
+  </nav>
+
+  <div class="section-divider">Section A – Compulsory</div>
+
+  <!-- QUESTION 1 (i) -->
+  <section id="q1-i" class="question-card">
+    <div class="question-header">
+      <h2>QUESTION 1 (i): Crime Scene Management</h2>
+      <span class="marks-badge">20 Marks</span>
+    </div>
+    <div class="definition-box">
+      <strong>Definition:</strong> Systematic crime-scene control.
+    </div>
+
+    <div class="grid-3">
+      <div class="sub-card">
+        <h3>1. Initial response</h3>
+        <ul>
+          <li>Assess the situation.</li>
+          <li>Protect human life.</li>
+          <li>Assist injured persons.</li>
+          <li>Call emergency services.</li>
+          <li>Identify potential hazards.</li>
+          <li>Record initial observations.</li>
+          <li>Notify relevant investigators.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>2. Secure the scene</h3>
+        <ul>
+          <li>Establish scene boundaries.</li>
+          <li>Erect police barriers.</li>
+          <li>Restrict unauthorised access.</li>
+          <li>Control entry points.</li>
+          <li>Maintain access register.</li>
+          <li>Prevent evidence contamination.</li>
+          <li>Protect fragile evidence.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>3. Preliminary assessment</h3>
+        <ul>
+          <li>Assess incident seriousness.</li>
+          <li>Identify potential evidence.</li>
+          <li>Identify possible hazards.</li>
+          <li>Establish scene boundaries.</li>
+          <li>Identify secondary scenes.</li>
+          <li>Allocate investigative responsibilities.</li>
+          <li>Select suitable search methods.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>4. Scene documentation</h3>
+        <ul>
+          <li>Record written observations.</li>
+          <li>Take overall photographs.</li>
+          <li>Prepare scene sketches.</li>
+          <li>Record relevant measurements.</li>
+          <li>Document weather conditions.</li>
+          <li>Record date and time.</li>
+          <li>Document emergency interventions.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>5. Crime scene photography</h3>
+        <ul>
+          <li>Photograph entire scene.</li>
+          <li>Photograph evidence locations.</li>
+          <li>Photograph individual exhibits.</li>
+          <li>Capture original conditions.</li>
+          <li>Preserve visual information.</li>
+          <li>Support scene reconstruction.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>6. Systematic searching</h3>
+        <ul>
+          <li>Select suitable search.</li>
+          <li>Conduct systematic examination.</li>
+          <li>Identify visible evidence.</li>
+          <li>Locate hidden evidence.</li>
+          <li>Recover trace evidence.</li>
+          <li>Record exhibit positions.</li>
+          <li>Avoid unnecessary disturbance.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>7. Evidence collection</h3>
+        <ul>
+          <li>Collect biological evidence.</li>
+          <li>Collect physical evidence.</li>
+          <li>Recover fingerprints carefully.</li>
+          <li>Recover footwear impressions.</li>
+          <li>Collect hair and fibres.</li>
+          <li>Package exhibits separately.</li>
+          <li>Label and seal exhibits.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>8. Chain of custody</h3>
+        <ul>
+          <li>Record exhibit descriptions.</li>
+          <li>Record collection dates.</li>
+          <li>Identify collecting officers.</li>
+          <li>Assign exhibit numbers.</li>
+          <li>Document evidence transfers.</li>
+          <li>Record storage conditions.</li>
+          <li>Maintain handling records.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>9. Laboratory examination</h3>
+        <ul>
+          <li>Submit relevant exhibits.</li>
+          <li>Conduct DNA analysis.</li>
+          <li>Examine fingerprints.</li>
+          <li>Conduct chemical analysis.</li>
+          <li>Perform ballistic examinations.</li>
+          <li>Examine questioned documents.</li>
+          <li>Maintain laboratory records.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>10. Interpretation and reporting</h3>
+        <ul>
+          <li>Review investigative findings.</li>
+          <li>Compare forensic results.</li>
+          <li>Examine alternative explanations.</li>
+          <li>Reconstruct possible events.</li>
+          <li>Prepare impartial reports.</li>
+          <li>Document scientific conclusions.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h3>11. Final scene release</h3>
+        <ul>
+          <li>Conduct final inspection.</li>
+          <li>Complete outstanding searches.</li>
+          <li>Account for exhibits.</li>
+          <li>Check scene documentation.</li>
+          <li>Record final condition.</li>
+          <li>Obtain release authorisation.</li>
+          <li>Document scene release.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="memory-box">
+      <strong>Memory sequence:</strong> Response &rarr; Security &rarr; Assessment &rarr; Documentation &rarr; Photography &rarr; Searching &rarr; Collection &rarr; Custody &rarr; Laboratory &rarr; Reporting &rarr; Release.
+    </div>
+  </section>
+
+  <!-- QUESTION 1 (ii) -->
+  <section id="q1-ii" class="question-card">
+    <div class="question-header">
+      <h2>QUESTION 1 (ii): Crime Scene Photography</h2>
+      <span class="marks-badge">20 Marks</span>
+    </div>
+
+    <h3 class="sub-heading">(a) Purposes and importance (4 Marks)</h3>
+    <div class="sub-card">
+      <ul>
+        <li>Preserve original scene.</li>
+        <li>Create permanent records.</li>
+        <li>Document evidence positions.</li>
+        <li>Support crime reconstruction.</li>
+        <li>Assist court proceedings.</li>
+        <li>Support forensic investigations.</li>
+        <li>Enable future examination.</li>
+        <li>Improve evidence presentation.</li>
+      </ul>
+    </div>
+
+    <h3 class="sub-heading">(b) Types and sequence (6 Marks)</h3>
+    <div class="grid-3">
+      <div class="sub-card">
+        <h4>1. Overall photographs</h4>
+        <ul>
+          <li>Show entire scene.</li>
+          <li>Capture general surroundings.</li>
+          <li>Show entrances and exits.</li>
+          <li>Establish scene layout.</li>
+          <li>Photograph scene first.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>2. Mid-range photographs</h4>
+        <ul>
+          <li>Show evidence relationships.</li>
+          <li>Connect surrounding objects.</li>
+          <li>Establish evidence locations.</li>
+          <li>Link overall photographs.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>3. Close-up photographs</h4>
+        <ul>
+          <li>Show individual exhibits.</li>
+          <li>Capture important details.</li>
+          <li>Reveal evidence characteristics.</li>
+          <li>Photograph without scale.</li>
+          <li>Photograph with scale.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="memory-box">
+      <strong>Correct photographic sequence:</strong> Overall photographs &rarr; Mid-range photographs &rarr; Close-up without scale &rarr; Close-up with scale.
+    </div>
+
+    <h3 class="sub-heading">(c) Equipment and techniques (5 Marks)</h3>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h4>Camera equipment</h4>
+        <ul>
+          <li>DSLR digital cameras.</li>
+          <li>Mirrorless digital cameras.</li>
+          <li>Compact digital cameras.</li>
+          <li>Macro photographic lenses.</li>
+          <li>Specialised forensic cameras.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>Essential accessories</h4>
+        <ul>
+          <li>Camera body.</li>
+          <li>Tripod support.</li>
+          <li>Wide-angle lenses.</li>
+          <li>Macro lenses.</li>
+          <li>Flash equipment.</li>
+          <li>Auxiliary lighting.</li>
+          <li>Photographic scales.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>Camera settings</h4>
+        <ul>
+          <li>Aperture controls light.</li>
+          <li>Shutter controls exposure.</li>
+          <li>ISO controls sensitivity.</li>
+          <li>Focus ensures sharpness.</li>
+          <li>White balance controls colour.</li>
+          <li>RAW preserves image-data.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>Lighting techniques</h4>
+        <ul>
+          <li>Use appropriate lighting.</li>
+          <li>Reduce unwanted shadows.</li>
+          <li>Illuminate important evidence.</li>
+          <li>Avoid excessive brightness.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">(d) Photographic errors (5 Marks)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Error</th>
+          <th>Prevention</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Blurred photographs</td><td>Proper camera focusing</td></tr>
+        <tr><td>Poor lighting</td><td>Suitable auxiliary lighting</td></tr>
+        <tr><td>Incorrect exposure</td><td>Adjust camera settings</td></tr>
+        <tr><td>Missing scales</td><td>Include measurement scales</td></tr>
+        <tr><td>Obstructed evidence</td><td>Avoid covering exhibits</td></tr>
+        <tr><td>Distorted images</td><td>Use suitable lenses</td></tr>
+        <tr><td>Missing photographs</td><td>Follow systematic sequence</td></tr>
+        <tr><td>Lost digital images</td><td>Maintain secure backups</td></tr>
+        <tr><td>Poor documentation</td><td>Record photograph numbers</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <div class="section-divider">Section B – Choose Any Three</div>
+
+  <!-- QUESTION 2 -->
+  <section id="q2" class="question-card">
+    <div class="question-header">
+      <h2>QUESTION 2: Road Traffic Evidence &amp; Search Methods</h2>
+      <span class="marks-badge">20 Marks</span>
+    </div>
+
+    <h3 class="sub-heading">(a) Road traffic evidence</h3>
+    <div class="grid-3">
+      <div class="sub-card">
+        <h4>i. Broken glass (3 Marks)</h4>
+        <ul>
+          <li>Identify possible glass sources.</li>
+          <li>Compare glass fragments.</li>
+          <li>Examine fragment characteristics.</li>
+          <li>Reconstruct collision circumstances.</li>
+          <li>Establish possible contact.</li>
+          <li>Associate objects and locations.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>ii. Paint transfers (3 Marks)</h4>
+        <ul>
+          <li>Identify transferred paint.</li>
+          <li>Compare paint composition.</li>
+          <li>Examine paint layers.</li>
+          <li>Determine possible sources.</li>
+          <li>Associate contacting vehicles.</li>
+          <li>Reconstruct collision circumstances.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>iii. Vehicle damage (2 Marks)</h4>
+        <ul>
+          <li>Examine impact locations.</li>
+          <li>Assess damage patterns.</li>
+          <li>Determine possible impact direction.</li>
+          <li>Reconstruct collision circumstances.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">(b) Four search methods (8 Marks)</h3>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h4>1. Line or strip search</h4>
+        <ul>
+          <li>Search parallel lines.</li>
+          <li>Assign individual strips.</li>
+          <li>Cover large areas.</li>
+          <li>Examine designated sections.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>2. Grid search</h4>
+        <ul>
+          <li>Conduct first line search.</li>
+          <li>Change search direction.</li>
+          <li>Search approximately ninety degrees.</li>
+          <li>Improve search coverage.</li>
+          <li>Reduce overlooked evidence.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>3. Spiral search</h4>
+        <ul>
+          <li>Follow spiral pattern.</li>
+          <li>Move inward or outward.</li>
+          <li>Search open areas.</li>
+          <li>Avoid missing evidence.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>4. Zone or quadrant</h4>
+        <ul>
+          <li>Divide scene sections.</li>
+          <li>Assign individual zones.</li>
+          <li>Search each section.</li>
+          <li>Examine buildings systematically.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">(c) Search method diagrams (4 Marks)</h3>
+    <div class="diagram-grid">
+      <div class="diagram-card">
+        <h4>Diagram 1: Line search</h4>
+        <svg viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="10" width="160" height="120" fill="#f8fafc" stroke="#1e3a5f" stroke-width="2"/>
+          <line x1="35" y1="20" x2="35" y2="120" stroke="#2b5b84" stroke-width="2"/>
+          <polygon points="35,122 31,114 39,114" fill="#2b5b84"/>
+          <line x1="62" y1="120" x2="62" y2="20" stroke="#2b5b84" stroke-width="2"/>
+          <polygon points="62,18 58,26 66,26" fill="#2b5b84"/>
+          <line x1="90" y1="20" x2="90" y2="120" stroke="#2b5b84" stroke-width="2"/>
+          <polygon points="90,122 86,114 94,114" fill="#2b5b84"/>
+          <line x1="118" y1="120" x2="118" y2="20" stroke="#2b5b84" stroke-width="2"/>
+          <polygon points="118,18 114,26 122,26" fill="#2b5b84"/>
+          <line x1="145" y1="20" x2="145" y2="120" stroke="#2b5b84" stroke-width="2"/>
+          <polygon points="145,122 141,114 149,114" fill="#2b5b84"/>
+        </svg>
+        <ul>
+          <li>Parallel search movement.</li>
+          <li>Each strip examined.</li>
+        </ul>
+      </div>
+
+      <div class="diagram-card">
+        <h4>Diagram 2: Grid search</h4>
+        <svg viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="10" width="160" height="120" fill="#f8fafc" stroke="#1e3a5f" stroke-width="2"/>
+          <!-- Vertical lines -->
+          <line x1="40" y1="20" x2="40" y2="120" stroke="#2b5b84" stroke-width="2"/>
+          <polygon points="40,122 36,114 44,114" fill="#2b5b84"/>
+          <line x1="90" y1="120" x2="90" y2="20" stroke="#2b5b84" stroke-width="2"/>
+          <polygon points="90,18 86,26 94,26" fill="#2b5b84"/>
+          <line x1="140" y1="20" x2="140" y2="120" stroke="#2b5b84" stroke-width="2"/>
+          <polygon points="140,122 136,114 144,114" fill="#2b5b84"/>
+          <!-- Horizontal lines -->
+          <line x1="20" y1="40" x2="160" y2="40" stroke="#d97706" stroke-width="2" stroke-dasharray="4,2"/>
+          <polygon points="162,40 154,36 154,44" fill="#d97706"/>
+          <line x1="160" y1="70" x2="20" y2="70" stroke="#d97706" stroke-width="2" stroke-dasharray="4,2"/>
+          <polygon points="18,70 26,66 26,74" fill="#d97706"/>
+          <line x1="20" y1="100" x2="160" y2="100" stroke="#d97706" stroke-width="2" stroke-dasharray="4,2"/>
+          <polygon points="162,100 154,96 154,104" fill="#d97706"/>
+        </svg>
+        <ul>
+          <li>Vertical search direction.</li>
+          <li>Horizontal search direction.</li>
+        </ul>
+      </div>
+
+      <div class="diagram-card">
+        <h4>Reference: Spiral search</h4>
+        <svg viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="10" width="160" height="120" fill="#f8fafc" stroke="#1e3a5f" stroke-width="2"/>
+          <path d="M 90,70 C 90,62 102,62 102,70 C 102,82 80,82 80,70 C 80,52 114,52 114,70 C 114,94 68,94 68,70 C 68,40 126,40 126,70 C 126,106 54,106 54,70" fill="none" stroke="#2b5b84" stroke-width="2"/>
+          <polygon points="54,67 50,75 58,75" fill="#2b5b84"/>
+        </svg>
+        <ul>
+          <li>Inward or outward spiral.</li>
+          <li>Ideal for open areas.</li>
+        </ul>
+      </div>
+
+      <div class="diagram-card">
+        <h4>Reference: Zone / Quadrant</h4>
+        <svg viewBox="0 0 180 140" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="10" width="160" height="120" fill="#f8fafc" stroke="#1e3a5f" stroke-width="2"/>
+          <line x1="90" y1="10" x2="90" y2="130" stroke="#1e3a5f" stroke-width="2"/>
+          <line x1="10" y1="70" x2="170" y2="70" stroke="#1e3a5f" stroke-width="2"/>
+          <text x="50" y="45" font-size="14" font-weight="bold" fill="#2b5b84" text-anchor="middle">Zone A</text>
+          <text x="130" y="45" font-size="14" font-weight="bold" fill="#2b5b84" text-anchor="middle">Zone B</text>
+          <text x="50" y="105" font-size="14" font-weight="bold" fill="#2b5b84" text-anchor="middle">Zone C</text>
+          <text x="130" y="105" font-size="14" font-weight="bold" fill="#2b5b84" text-anchor="middle">Zone D</text>
+        </svg>
+        <ul>
+          <li>Divided into sub-sections.</li>
+          <li>Systematic room/area search.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTION 3 -->
+  <section id="q3" class="question-card">
+    <div class="question-header">
+      <h2>QUESTION 3: Forensic Science Directorate</h2>
+      <span class="marks-badge">20 Marks</span>
+    </div>
+    <h3 class="sub-heading">Significance to Zimbabwean policing</h3>
+
+    <div class="grid-3">
+      <div class="sub-card">
+        <h4>1. Scientific investigations</h4>
+        <ul>
+          <li>Apply scientific methods.</li>
+          <li>Examine physical evidence.</li>
+          <li>Improve investigative accuracy.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>2. Suspect identification</h4>
+        <ul>
+          <li>Examine DNA profiles.</li>
+          <li>Compare fingerprints.</li>
+          <li>Analyse biological materials.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>3. Victim identification</h4>
+        <ul>
+          <li>Examine human remains.</li>
+          <li>Conduct DNA profiling.</li>
+          <li>Apply forensic anthropology.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>4. Murder investigations</h4>
+        <ul>
+          <li>Examine blood evidence.</li>
+          <li>Analyse biological samples.</li>
+          <li>Support death investigations.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>5. Sexual offences</h4>
+        <ul>
+          <li>Examine biological evidence.</li>
+          <li>Analyse body fluids.</li>
+          <li>Associate individuals with evidence.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>6. Fingerprint examination</h4>
+        <ul>
+          <li>Detect latent fingerprints.</li>
+          <li>Develop fingerprint impressions.</li>
+          <li>Compare fingerprint characteristics.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>7. Drug investigations</h4>
+        <ul>
+          <li>Identify suspected substances.</li>
+          <li>Analyse chemical materials.</li>
+          <li>Conduct toxicological examinations.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>8. Ballistic investigations</h4>
+        <ul>
+          <li>Examine recovered firearms.</li>
+          <li>Compare bullets and cartridges.</li>
+          <li>Examine gunshot residue.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>9. Document examination</h4>
+        <ul>
+          <li>Examine questioned documents.</li>
+          <li>Detect document alterations.</li>
+          <li>Compare handwriting characteristics.</li>
+          <li>Investigate signature forgery.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>10. Road accident investigations</h4>
+        <ul>
+          <li>Examine vehicle damage.</li>
+          <li>Analyse road evidence.</li>
+          <li>Reconstruct collision circumstances.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>11. Arson investigations</h4>
+        <ul>
+          <li>Examine fire debris.</li>
+          <li>Investigate possible ignition sources.</li>
+          <li>Analyse chemical residues.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>12. Digital investigations</h4>
+        <ul>
+          <li>Examine electronic devices.</li>
+          <li>Recover digital information.</li>
+          <li>Preserve electronic evidence.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>13. Crime scene association</h4>
+        <ul>
+          <li>Apply Locard's principle.</li>
+          <li>Examine transferred materials.</li>
+          <li>Associate people and objects.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>14. Crime reconstruction</h4>
+        <ul>
+          <li>Analyse physical evidence.</li>
+          <li>Examine scene photographs.</li>
+          <li>Compare investigative findings.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>15. Court evidence presentation</h4>
+        <ul>
+          <li>Prepare forensic reports.</li>
+          <li>Present expert findings.</li>
+          <li>Explain scientific conclusions.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>16. Excluding innocent suspects</h4>
+        <ul>
+          <li>Identify contradictory evidence.</li>
+          <li>Challenge incorrect allegations.</li>
+          <li>Prevent wrongful convictions.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>17. Investigative accuracy</h4>
+        <ul>
+          <li>Reduce investigative assumptions.</li>
+          <li>Improve evidence interpretation.</li>
+          <li>Support objective investigations.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>18. Wildlife investigations</h4>
+        <ul>
+          <li>Examine animal materials.</li>
+          <li>Identify biological evidence.</li>
+          <li>Investigate wildlife offences.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>19. Evidence preservation</h4>
+        <ul>
+          <li>Prevent evidence contamination.</li>
+          <li>Maintain chain custody.</li>
+          <li>Preserve exhibit integrity.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>20. Public confidence</h4>
+        <ul>
+          <li>Promote scientific policing.</li>
+          <li>Strengthen public trust.</li>
+          <li>Support criminal justice.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <strong>Remember:</strong> The source supports the forensic functions listed, but does not independently establish the Directorate's full organisational structure or statutory mandate.
+    </div>
+  </section>
+
+  <!-- QUESTION 4 -->
+  <section id="q4" class="question-card">
+    <div class="question-header">
+      <h2>QUESTION 4: Murder Scene Scenario</h2>
+      <span class="marks-badge">20 Marks</span>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <h3 class="sub-heading">(a) First responding officer (5 Marks)</h3>
+        <div class="sub-card">
+          <h4>1. Protect human life</h4>
+          <ul>
+            <li>Assess victim condition.</li>
+            <li>Arrange medical assistance.</li>
+          </ul>
+          <h4>2. Identify hazards</h4>
+          <ul>
+            <li>Identify dangerous objects.</li>
+            <li>Assess environmental hazards.</li>
+          </ul>
+          <h4>3. Secure crime scene</h4>
+          <ul>
+            <li>Establish scene boundaries.</li>
+            <li>Restrict public access.</li>
+          </ul>
+          <h4>4. Control the crowd</h4>
+          <ul>
+            <li>Remove unnecessary persons.</li>
+            <li>Identify potential witnesses.</li>
+            <li>Prevent evidence disturbance.</li>
+          </ul>
+          <h4>5. Record observations</h4>
+          <ul>
+            <li>Record arrival time.</li>
+            <li>Document scene conditions.</li>
+            <li>Record visible evidence.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="sub-heading">(b) Scene processing (5 Marks)</h3>
+        <div class="sub-card">
+          <h4>1. Establish boundaries</h4>
+          <ul>
+            <li>Secure house surroundings.</li>
+            <li>Protect exterior evidence.</li>
+          </ul>
+          <h4>2. Preliminary assessment</h4>
+          <ul>
+            <li>Identify possible evidence.</li>
+            <li>Assess scene hazards.</li>
+          </ul>
+          <h4>3. Scene documentation</h4>
+          <ul>
+            <li>Take overall photographs.</li>
+            <li>Prepare scene sketches.</li>
+            <li>Record evidence positions.</li>
+          </ul>
+          <h4>4. Systematic searching</h4>
+          <ul>
+            <li>Use zone searching.</li>
+            <li>Search exterior systematically.</li>
+            <li>Locate additional evidence.</li>
+          </ul>
+          <h4>5. Evidence collection</h4>
+          <ul>
+            <li>Collect blood samples.</li>
+            <li>Recover glass fragments.</li>
+            <li>Document footwear impressions.</li>
+            <li>Package exhibits separately.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">(c) Photographing and collecting evidence (6 Marks)</h3>
+    <div class="grid-3">
+      <div class="sub-card">
+        <h4>1. Bloodstains</h4>
+        <strong>Photography:</strong>
+        <ul>
+          <li>Overall scene photographs.</li>
+          <li>Mid-range evidence photographs.</li>
+          <li>Close-up stain photographs.</li>
+          <li>Include photographic scales.</li>
+        </ul>
+        <strong>Collection:</strong>
+        <ul>
+          <li>Use sterile materials.</li>
+          <li>Collect appropriate samples.</li>
+          <li>Obtain control samples.</li>
+          <li>Dry samples appropriately.</li>
+          <li>Package separately.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h4>2. Broken glass</h4>
+        <strong>Photography:</strong>
+        <ul>
+          <li>Photograph broken window.</li>
+          <li>Record glass distribution.</li>
+          <li>Photograph important fragments.</li>
+          <li>Include measurement scales.</li>
+        </ul>
+        <strong>Collection:</strong>
+        <ul>
+          <li>Use protective equipment.</li>
+          <li>Collect representative fragments.</li>
+          <li>Use rigid containers.</li>
+          <li>Label each exhibit.</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h4>3. Footwear impressions</h4>
+        <strong>Photography:</strong>
+        <ul>
+          <li>Photograph original impressions.</li>
+          <li>Capture overall location.</li>
+          <li>Take detailed photographs.</li>
+          <li>Position scale appropriately.</li>
+        </ul>
+        <strong>Collection:</strong>
+        <ul>
+          <li>Photograph before collection.</li>
+          <li>Measure impression dimensions.</li>
+          <li>Make suitable casts.</li>
+          <li>Protect fragile impressions.</li>
+          <li>Label recovered casts.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">(d) Evidence integrity and admissibility (4 Marks)</h3>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h4>1. Chain of custody</h4>
+        <ul>
+          <li>Record every transfer.</li>
+          <li>Identify handling officers.</li>
+          <li>Label and seal.</li>
+          <li>Maintain handling records.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>2. Prevent contamination</h4>
+        <ul>
+          <li>Wear protective equipment.</li>
+          <li>Change gloves regularly.</li>
+          <li>Separate different exhibits.</li>
+          <li>Use suitable packaging.</li>
+          <li>Maintain storage conditions.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUESTION 5 -->
+  <section id="q5" class="question-card">
+    <div class="question-header">
+      <h2>QUESTION 5: Limitations of Single Evidence Sources</h2>
+      <span class="marks-badge">20 Marks</span>
+    </div>
+
+    <div class="definition-box">
+      <strong>Introduction:</strong> Evidence has limitations &bull; No source proves everything &bull; Corroboration strengthens investigations.
+    </div>
+
+    <div class="grid-3">
+      <div class="sub-card">
+        <h4>1. Evidence contamination</h4>
+        <ul>
+          <li>Biological evidence contamination.</li>
+          <li>Accidental material transfer.</li>
+          <li>Improper exhibit handling.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>2. Human error</h4>
+        <ul>
+          <li>Incorrect evidence collection.</li>
+          <li>Mistaken forensic interpretation.</li>
+          <li>Faulty investigative observations.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>3. Limited identification</h4>
+        <ul>
+          <li>Evidence may be class-based.</li>
+          <li>Sources may share characteristics.</li>
+          <li>Individual identification may fail.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>4. Alternative explanations</h4>
+        <ul>
+          <li>Evidence has alternatives.</li>
+          <li>Innocent contact possible.</li>
+          <li>Presence does not prove guilt.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>5. Eyewitness limitations</h4>
+        <ul>
+          <li>Poor visibility conditions.</li>
+          <li>Memory may deteriorate.</li>
+          <li>Stress affects recollection.</li>
+          <li>External influence possible.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>6. False confessions</h4>
+        <ul>
+          <li>Intimidation affects statements.</li>
+          <li>Pressure affects reliability.</li>
+          <li>Misunderstandings affect accounts.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>7. Incomplete evidence</h4>
+        <ul>
+          <li>Evidence may be absent.</li>
+          <li>Materials may disappear.</li>
+          <li>Important traces overlooked.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>8. Environmental deterioration</h4>
+        <ul>
+          <li>Rain damages evidence.</li>
+          <li>Wind disperses materials.</li>
+          <li>Heat alters substances.</li>
+          <li>Humidity affects preservation.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>9. DNA limitations</h4>
+        <ul>
+          <li>Transfer may occur.</li>
+          <li>Contamination may occur.</li>
+          <li>Deposition time uncertain.</li>
+          <li>Activity interpretation difficult.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>10. Fingerprint limitations</h4>
+        <ul>
+          <li>Partial fingerprint impressions.</li>
+          <li>Smudged fingerprint impressions.</li>
+          <li>Unsuitable comparison surfaces.</li>
+          <li>Insufficient identifying features.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>11. Photography limitations</h4>
+        <ul>
+          <li>Poor lighting conditions.</li>
+          <li>Incorrect camera focus.</li>
+          <li>Distorted spatial relationships.</li>
+          <li>Missing visual information.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>12. Technological limitations</h4>
+        <ul>
+          <li>Inadequate forensic equipment.</li>
+          <li>Limited laboratory facilities.</li>
+          <li>Insufficient trained personnel.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>13. Financial constraints</h4>
+        <ul>
+          <li>Expensive forensic examinations.</li>
+          <li>Limited investigative resources.</li>
+          <li>Delayed laboratory results.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>14. Interpretation errors</h4>
+        <ul>
+          <li>Incorrect result interpretation.</li>
+          <li>Alternative scientific explanations.</li>
+          <li>Misleading forensic conclusions.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>15. Chain custody problems</h4>
+        <ul>
+          <li>Missing collection records.</li>
+          <li>Unrecorded evidence transfers.</li>
+          <li>Uncertain exhibit integrity.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>16. Investigative bias</h4>
+        <ul>
+          <li>Premature suspect identification.</li>
+          <li>Ignoring alternative explanations.</li>
+          <li>Selective evidence interpretation.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>17. Incomplete reconstruction</h4>
+        <ul>
+          <li>One exhibit insufficient.</li>
+          <li>Events remain unexplained.</li>
+          <li>Sequence remains uncertain.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>18. Circumstantial evidence</h4>
+        <ul>
+          <li>Requires logical inference.</li>
+          <li>Innocent explanations possible.</li>
+          <li>Context determines evidential value.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>19. Digital evidence limitations</h4>
+        <ul>
+          <li>Information may disappear.</li>
+          <li>Data may change.</li>
+          <li>Authenticity requires verification.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>20. Need for corroboration</h4>
+        <ul>
+          <li>Combine independent evidence.</li>
+          <li>Compare witness accounts.</li>
+          <li>Examine laboratory findings.</li>
+          <li>Evaluate physical evidence.</li>
+          <li>Consider alternative explanations.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="memory-box">
+      <strong>Conclusion:</strong> Avoid single-source conclusions &bull; Combine different evidence &bull; Improve investigative reliability &bull; Promote fair justice.
+    </div>
+  </section>
+
+  <!-- QUESTION 6 -->
+  <section id="q6" class="question-card">
+    <div class="question-header">
+      <h2>QUESTION 6: Arson Investigation</h2>
+      <span class="marks-badge">20 Marks</span>
+    </div>
+
+    <h3 class="sub-heading">(a) Definition and forensic role (4 Marks)</h3>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h4>Definition of arson</h4>
+        <ul>
+          <li>Deliberate unlawful fire-setting.</li>
+          <li>Intentional property damage.</li>
+          <li>Destruction through fire.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>Forensic science role</h4>
+        <ul>
+          <li><strong>1. Determine fire origin:</strong> Identify probable origin; examine fire damage.</li>
+          <li><strong>2. Determine fire cause:</strong> Investigate possible ignition; examine electrical failures.</li>
+          <li><strong>3. Identify chemical substances:</strong> Examine fire debris; analyse chemical residues.</li>
+          <li><strong>4. Provide scientific evidence:</strong> Conduct laboratory examinations; interpret forensic findings.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">(b) Four scene management procedures (4 Marks)</h3>
+    <div class="grid-2">
+      <div class="sub-card">
+        <h4>1. Secure fire scene</h4>
+        <ul>
+          <li>Establish safety perimeter.</li>
+          <li>Prevent unauthorised access.</li>
+        </ul>
+        <h4>2. Assess scene hazards</h4>
+        <ul>
+          <li>Identify unstable structures.</li>
+          <li>Identify electrical dangers.</li>
+          <li>Identify hazardous chemicals.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>3. Control scene access</h4>
+        <ul>
+          <li>Restrict authorised entry.</li>
+          <li>Maintain access register.</li>
+        </ul>
+        <h4>4. Preliminary documentation</h4>
+        <ul>
+          <li>Assess fire damage.</li>
+          <li>Record scene conditions.</li>
+          <li>Plan investigative procedures.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">(c) Identify fire origin (6 Marks)</h3>
+    <div class="grid-3">
+      <div class="sub-card">
+        <h4>1. Overall examination</h4>
+        <ul>
+          <li>Examine entire building.</li>
+          <li>Assess affected areas.</li>
+          <li>Understand building layout.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>2. Scene documentation</h4>
+        <ul>
+          <li>Photograph fire damage.</li>
+          <li>Prepare scene sketches.</li>
+          <li>Record observations.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>3. Examine fire patterns</h4>
+        <ul>
+          <li>Assess damage distribution.</li>
+          <li>Examine ventilation effects.</li>
+          <li>Consider building materials.</li>
+          <li>Consider firefighting effects.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>4. Examine ignition sources</h4>
+        <ul>
+          <li>Inspect electrical equipment.</li>
+          <li>Examine damaged wiring.</li>
+          <li>Consider possible failures.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>5. Collect physical evidence</h4>
+        <ul>
+          <li>Recover fire debris.</li>
+          <li>Collect damaged components.</li>
+          <li>Identify suspected containers.</li>
+          <li>Preserve relevant materials.</li>
+        </ul>
+      </div>
+      <div class="sub-card">
+        <h4>6. Laboratory examination</h4>
+        <ul>
+          <li>Package evidence appropriately.</li>
+          <li>Label and seal.</li>
+          <li>Submit forensic exhibits.</li>
+          <li>Analyse chemical residues.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div>
+        <h3 class="sub-heading">(d) Three types of evidence (3 Marks)</h3>
+        <div class="sub-card">
+          <h4>1. Fire debris</h4>
+          <ul>
+            <li>Recover affected materials.</li>
+            <li>Identify chemical residues.</li>
+            <li>Examine possible ignitable liquids.</li>
+          </ul>
+          <h4>2. Electrical equipment</h4>
+          <ul>
+            <li>Examine damaged appliances.</li>
+            <li>Inspect electrical components.</li>
+            <li>Investigate possible electrical failures.</li>
+          </ul>
+          <h4>3. Suspected liquid containers</h4>
+          <ul>
+            <li>Recover relevant containers.</li>
+            <li>Examine suspected substances.</li>
+            <li>Identify chemical contents.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="sub-heading">(e) Three collection precautions (3 Marks)</h3>
+        <div class="sub-card">
+          <h4>1. Suitable airtight containers</h4>
+          <ul>
+            <li>Use clean containers.</li>
+            <li>Prevent volatile substance loss.</li>
+            <li>Maintain airtight seals.</li>
+          </ul>
+          <h4>2. Prevent contamination</h4>
+          <ul>
+            <li>Wear protective equipment.</li>
+            <li>Use clean tools.</li>
+            <li>Package samples separately.</li>
+          </ul>
+          <h4>3. Maintain chain custody</h4>
+          <ul>
+            <li>Label every exhibit.</li>
+            <li>Seal collected samples.</li>
+            <li>Record collection details.</li>
+            <li>Document every transfer.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MASTER EXAMINATION MEMORY MAP -->
+  <section id="master-map" class="question-card master-map">
+    <div class="question-header">
+      <h2>MASTER EXAMINATION MEMORY MAP – FSI105</h2>
+      <span class="marks-badge">Quick Recall</span>
+    </div>
+
+    <div class="grid-3">
+      <div class="sub-card">
+        <h4>1. Crime scene management</h4>
+        <ul>
+          <li>Response</li>
+          <li>Security</li>
+          <li>Assessment</li>
+          <li>Documentation</li>
+          <li>Photography</li>
+          <li>Searching</li>
+          <li>Collection</li>
+          <li>Chain custody</li>
+          <li>Laboratory</li>
+          <li>Reporting</li>
+          <li>Release</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h4>2. Crime scene photography</h4>
+        <ul>
+          <li>Overall</li>
+          <li>Mid-range</li>
+          <li>Close-up</li>
+          <li>Equipment</li>
+          <li>Lighting</li>
+          <li>Scales</li>
+          <li>Techniques</li>
+          <li>Errors</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h4>3. Search methods</h4>
+        <ul>
+          <li>Line</li>
+          <li>Grid</li>
+          <li>Spiral</li>
+          <li>Zone</li>
+          <li>Wheel</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h4>4. Forensic Directorate</h4>
+        <ul>
+          <li>Scientific investigation</li>
+          <li>Suspect identification</li>
+          <li>Victim identification</li>
+          <li>Laboratory examination</li>
+          <li>Court presentation</li>
+          <li>Public confidence</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h4>5. Evidence limitations</h4>
+        <ul>
+          <li>Contamination</li>
+          <li>Human error</li>
+          <li>Bias</li>
+          <li>Deterioration</li>
+          <li>Misinterpretation</li>
+          <li>Incomplete evidence</li>
+          <li>Corroboration</li>
+        </ul>
+      </div>
+
+      <div class="sub-card">
+        <h4>6. Arson investigation</h4>
+        <ul>
+          <li>Scene security</li>
+          <li>Fire origin</li>
+          <li>Fire cause</li>
+          <li>Fire patterns</li>
+          <li>Physical evidence</li>
+          <li>Laboratory analysis</li>
+          <li>Evidence preservation</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL EXAMINATION ADVICE -->
+  <section id="exam-advice" class="advice-card">
+    <h2>My final examination advice</h2>
+    <ul>
+      <li>Memorise headings first.</li>
+      <li>Learn three keywords each.</li>
+      <li>Practise expanding keywords.</li>
+      <li>Draw search diagrams.</li>
+      <li>Understand forensic examples.</li>
+      <li>Practise timed examination answers.</li>
+      <li>Always write conclusions.</li>
+    </ul>
+    <p style="margin-top: 12px; font-size: 0.92rem; color: #065f46;">
+      <strong>Remember:</strong> Three or four words are memory triggers. In the actual examination, expand each trigger into a complete explanation to earn the available marks.
+    </p>
+  </section>
+
+</div>
+<section id="pagination" class="section-p1">
+<a href="fb.html">1</a>
+
+
+<a href="fb2.html">></i></a>
+<a href="fb500.html">>|</i></a>
+    </section>
+</body>
+</html>

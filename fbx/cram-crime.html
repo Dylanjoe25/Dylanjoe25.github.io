@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><style>
+@font-face {
+  font-family: "Optimistic";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Optimistic Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
+}
+:where(html) {
+  font-family: "Optimistic", system-ui, sans-serif;
+}
+:where(code, pre, kbd, samp) {
+  font-family: "Optimistic Mono", ui-monospace, monospace;
+}
+</style><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FSI105 — 2-Page Cram Sheet</title>
+<style>
+@page{size:A4;margin:10mm}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:#141c2e;line-height:1.35;background:#e9ecf1}
+.toolbar{max-width:210mm;margin:12px auto;padding:0 10px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.toolbar button{border:0;background:#0f2a5a;color:#fff;padding:10px 16px;border-radius:999px;font-weight:800;cursor:pointer}
+.toolbar span{font-size:13px;color:#555}
+.sheet{width:210mm;min-height:297mm;margin:0 auto;background:#fff;padding:9mm 9mm 7mm;box-shadow:0 10px 30px rgba(0,0,0,.15)}
+.sheet + .sheet{margin-top:12px}
+header{border-bottom:3px solid #0f2a5a;padding-bottom:6px;display:flex;justify-content:space-between;gap:12px;align-items:flex-end}
+header h1{font-size:22px;line-height:1.05;margin:0} header h1 small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#c99a2b;margin-bottom:3px}
+.badge{background:#0f2a5a;color:#fff;padding:6px 9px;border-radius:8px;font-size:11px;font-weight:800;text-align:center;line-height:1.2}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:8px}
+.col{display:flex;flex-direction:column;gap:8px}
+.box{border:1px solid #dde3ee;border-radius:10px;padding:8px 9px}
+.box h2{margin:0 0 5px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;background:#0f2a5a;color:#fff;padding:5px 7px;border-radius:6px}
+.box h2.gold{background:#c99a2b;color:#111}
+.box h3{margin:6px 0 3px;font-size:12.5px}
+p,li{font-size:11.2px;margin:0} ul{margin:3px 0 0 14px;padding:0} li{margin:2px 0}
+.small{font-size:10.5px;color:#444} .pill{display:inline-block;background:#eef3ff;padding:2px 6px;border-radius:999px;font-weight:700;font-size:10.5px;margin:1px 2px 1px 0}
+table{width:100%;border-collapse:collapse;font-size:10.8px} th{background:#0f2a5a;color:#fff;text-align:left;padding:4px 5px} td{padding:4px 5px;border-bottom:1px solid #eee;vertical-align:top}
+.callout{background:#fff3d6;border:1px solid #e8c85a;border-radius:8px;padding:7px 8px;font-size:11px}
+.footer{margin-top:7px;display:flex;justify-content:space-between;font-size:10px;color:#666;border-top:1px solid #ddd;padding-top:5px}
+.diagram{font-family:monospace;font-size:9.5px;line-height:1.25;background:#f6f8fb;border:1px solid #dde3ee;border-radius:8px;padding:6px;white-space:pre;overflow:hidden}
+.check{font-size:11px} .check b{color:#0e7a4a}
+@media print{body{background:#fff}.toolbar{display:none}.sheet{box-shadow:none;margin:0;width:auto;min-height:0;padding:0}.sheet+.sheet{page-break-before:always;margin-top:0}}
+</style>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<section id="pagination" class="section-p1">
+<a href="fb.html">1</a>
+<a href="fb2.html">></i></a>
+<a href="fb500.html">>|</i></a>
+    </section>
+<div class="toolbar"><span>FSI105 • Print this → Save as PDF • 2 pages only</span><button onclick="window.print()">🖨️ Print / Save PDF</button></div>
+
+<!-- PAGE 1 -->
+<div class="sheet">
+<header><h1><small>FSI105 • Crime Scene Management & Photography</small>2-PAGE CRAM SHEET</h1><div class="badge">SECTION A<br>COMPULSORY<br>Q1 = 40 MARKS</div></header>
+<p class="small" style="margin-top:6px"><b>Golden rule:</b> Protect life → Secure → Document <i>before</i> you touch → Search systematically → Collect + package correctly → Chain of custody → Lab → Release. <b>Never</b> list without explaining when Q says <i>discuss / explain / examine</i>.</p>
+<div class="grid">
+<div class="col">
+<div class="box"><h2>1 • 9 Stages — Crime Scene Management</h2>
+<ol style="margin:3px 0 0 16px;padding:0;font-size:11.2px"><li><b>Initial response & safety:</b> Assess, aid injured, call medics, spot dangers (weapons/fire/chemicals/bio), don't move things, note actions.</li>
+<li><b>Secure & isolate:</b> Tape / barrier, restrict to authorised only, no public / relatives / media, controlled entry/exit, <b>access register</b>, expand if needed.</li>
+<li><b>Preliminary assessment & planning:</b> Nature/seriousness, evidence + hazards, primary vs secondary scene, witnesses/suspects, resources, assign roles, choose search method.</li>
+<li><b>Preliminary documentation:</b> Notes, photos, sketches, measurements, date/time/weather/light, who was present, changes by medics.</li>
+<li><b>Photography:</b> Before moving anything. See box →</li>
+<li><b>Systematic search:</b> Line, Grid, Spiral, Zone, Wheel. Record location of <i>every</i> exhibit before moving.</li>
+<li><b>Collection & preservation:</b> Correct method per type, separate packaging, label + seal.</li>
+<li><b>Chain of custody:</b> See below — proves court exhibit = scene exhibit.</li>
+<li><b>Lab + Release:</b> Submit to lab, get results, final check, <b>authorised release</b> + record who/when.</li></ol></div>
+<div class="box"><h2 class="gold">2 • Photography — 3 Levels</h2>
+<p><span class="pill">OVERALL</span> Whole scene, from 4 corners / entrances. Shows layout + context.</p>
+<p><span class="pill">MID-RANGE</span> Exhibit + surroundings. Shows relationship / position.</p>
+<p><span class="pill">CLOSE-UP</span> Single exhibit, detail. <b>Always with scale</b> + without scale. Fill frame.</p>
+<p class="small" style="margin-top:4px"><b>Rules:</b> Before moving anything • Overlap shots • Log every photo (no., time, subject, photographer) • No staging • Protect memory card / originals.</p></div>
+<div class="box"><h2>3 • Search Methods — Know the Diagram</h2>
+<div class="diagram">LINE:  |||||  → walk parallel strips, one direction
+GRID:  ++++  → line twice, 2nd at ~90° — most thorough
+SPIRAL: ◎ → centre-out or outside-in, one searcher
+ZONE:  ┌─┬─┐ → divide into quadrants, team per zone
+WHEEL: ✳ → centre point, spokes out — small / round scenes</div>
+<p class="small"><b>Choose by:</b> Size/shape of scene • No. of searchers • Type of evidence • Indoor vs outdoor • Time/weather.</p></div>
+</div>
+<div class="col">
+<div class="box"><h2>4 • Locard + Evidence Types</h2>
+<p><b>Locard's Exchange Principle:</b> <i>Every contact leaves a trace.</i> Offender ↔ victim ↔ scene exchange material. Links suspect to scene.</p>
+<table><tr><th>Type</th><th>Examples</th></tr>
+<tr><td><b>Physical</b></td><td>Weapons, glass, paint, soil, toolmarks</td></tr>
+<tr><td><b>Biological</b></td><td>Blood, saliva, semen, hair, tissue</td></tr>
+<tr><td><b>Class</b></td><td>Shared by group — fibre type, blood group</td></tr>
+<tr><td><b>Individual</b></td><td>Unique — DNA, fingerprint, bullet striations</td></tr>
+<tr><td><b>Trace</b></td><td>Tiny — fibres, hairs, paint chips, glass frags</td></tr></table></div>
+<div class="box"><h2 class="gold">5 • Chain of Custody — Memorise</h2>
+<p><b>Definition:</b> Documented history of collection, handling, transfer, storage & examination.</p>
+<p><b>Record:</b> Description • Exhibit No. • Date/time collected • Collector name + signature • Location found • Every handler + transfer date • Storage / sealing • Lab exams.</p>
+<p class="small"><b>Why:</b> Proves no tampering / substitution / contamination. Break in chain = evidence may be excluded.</p></div>
+<div class="box"><h2>6 • Collection & Packaging</h2>
+<ul><li><b>Biological:</b> Dry first, paper bags/envelopes — <b>never plastic</b> (mould). Gloves, change between exhibits.</li>
+<li><b>Wet / blood:</b> Air-dry, refrigerate if needed, leak-proof + biohazard label.</li>
+<li><b>Sharp / weapons:</b> Secure, rigid container, don't clean / test-fire, preserve fingerprints.</li>
+<li><b>Trace:</b> Tape lift / tweezers, separate packaging, avoid loss.</li>
+<li><b>General:</b> One exhibit = one package • Label: case no., exhibit no., description, date/time, collector • Seal + sign across seal.</li></ul></div>
+<div class="box"><h2>7 • Forensic Science — 4 Roles</h2><p><b>Identification</b> (what is it?) → <b>Examination</b> (test it) → <b>Interpretation</b> (what does it mean?) → <b>Presentation</b> (court / report).</p><p class="small"><b>Specialists:</b> DNA • Fingerprints • Toxicology • Ballistics • Pathology • Documents • Biology.</p></div>
+<div class="callout"><b>20-mark formula:</b> Intro (2 lines) + 10–15 developed points (point → explain → example) + Conclusion (2 lines). For Q1, use the 9 stages as your paragraphs.</div>
+</div>
+</div>
+<div class="footer"><span>Page 1 of 2 • FSI105 Cram Sheet</span><span>Master Q1 first — it underpins Q2 & Q4</span></div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="sheet">
+<header><h1><small>FSI105 • Section B — Answer 3 of 6</small>SECTION B • ARSON • ACCIDENTS • LIMITS</h1><div class="badge">EXAM<br>TECHNIQUE<br>INSIDE ↓</div></header>
+<div class="grid">
+<div class="col">
+<div class="box"><h2>8 • Arson / Fire Investigation</h2>
+<p><b>Aim:</b> Find <b>origin</b> (where it started) + <b>cause</b> (how / why).</p>
+<h3>Indicators of origin</h3><ul><li>Lowest / deepest burning, V-patterns on walls</li><li>Most damage / charring, melted materials</li><li>Fire travelled <i>up + out</i> — trace back down</li></ul>
+<h3>3 Key exhibits</h3><ul><li><b>Fire debris</b> — from origin, for ignitable-liquid analysis</li><li><b>Damaged electrical equipment / wiring</b> — fault vs arson?</li><li><b>Suspected ignitable-liquid containers / residues</b> — chemical ID</li></ul>
+<h3>Fire debris: 3 precautions</h3><ul><li><b>Airtight, clean containers</b> — stop volatile loss</li><li><b>Prevent contamination</b> — PPE, clean tools, separate packaging</li><li><b>Label, seal + chain of custody</b> — collector, date, location, every transfer</li></ul>
+<p class="small"><b>Don't:</b> Use plastic bags that leak volatiles • Mix samples • Delay submission.</p></div>
+<div class="box"><h2>9 • Road Traffic Accidents</h2>
+<ul><li><b>Glass:</b> Headlight / windscreen fragments — match to vehicle, direction, point of impact.</li>
+<li><b>Paint:</b> Chips / transfer — colour, layers → make/model, contact between vehicles.</li>
+<li><b>Vehicle damage:</b> Position, height, crush pattern → speed, angle, point of impact.</li>
+<li><b>Also:</b> Tyre marks / skid marks, debris field, blood, clothing fibres, photos + measurements + sketch before moving vehicles.</li></ul></div>
+<div class="box"><h2>10 • Evidence Limitations — Use in Every Evaluation Q</h2>
+<ul><li><b>Contamination</b> — public, weather, first responders, poor packaging</li>
+<li><b>Human error</b> — missed evidence, wrong method, poor notes</li>
+<li><b>Bias</b> — confirmation bias, tunnel vision</li>
+<li><b>No corroboration</b> — forensic alone ≠ guilt, needs witness / CCTV / motive</li>
+<li><b>Degradation / loss</b> — heat, rain, time, handling</li>
+<li><b>Limits of science</b> — class evidence can't individualise, DNA ≠ when/how</li></ul>
+<p class="small"><b>Exam line:</b> “Forensic evidence is powerful but not conclusive on its own — it must be interpreted in context and corroborated.”</p></div>
+</div>
+<section id="pagination" class="section-p1">
+<a href="fb.html">1</a>
+<a href="fb2.html">></i></a>
+<a href="fb500.html">>|</i></a>
+    </section>
+
+
+<div class="col">
+<div class="box"><h2 class="gold">11 • Marks → How Much to Write</h2>
+<table><tr><th>Marks</th><th>Do this</th></tr><tr><td>2</td><td>2 explained points / 2 facts</td></tr><tr><td>3</td><td>3 relevant points</td></tr><tr><td>4–6</td><td>4–6 developed points</td></tr><tr><td>8</td><td>4 well-explained points</td></tr><tr><td>20</td><td>Intro + 10–15 points + Conclusion</td></tr></table>
+<p class="small" style="margin-top:4px">Define key term first. One point = <b>Point → Explain → Example.</b> Link every point back to the question.</p></div>
+<div class="box"><h2>12 • Quick-Fire Self-Test — Answers in Brackets</h2>
+<p class="check">1. Every contact leaves a trace? <b>Locard</b><br>
+2. Whole scene photos? <b>Overall</b><br>
+3. Search at ~90° twice? <b>Grid</b><br>
+4. Documented history of handling? <b>Chain of custody</b><br>
+5. Purpose of forensic photography? <b>Preserve visual record</b><br>
+6. Biological in plastic? <b>NO — paper, dry first</b><br>
+7. Close-up without scale? <b>Wrong — always with scale</b></p></div>
+<div class="box"><h2>13 • Scene Release Checklist</h2>
+<ul><li>☐ All exhibits collected + logged</li><li>☐ Photos / sketches / measurements complete</li><li>☐ Lab submissions documented</li><li>☐ Access register closed</li><li>☐ Authorisation to release recorded</li><li>☐ Who / when released, to whom</li></ul></div>
+<div class="box"><h2>14 • 10-Minute Revision Plan</h2>
+<p><b>0–3 min:</b> Recite 9 stages out loud.<br><b>3–6 min:</b> Draw 5 search patterns from memory.<br><b>6–8 min:</b> Say chain of custody fields + Locard.<br><b>8–10 min:</b> Do 5 quiz Qs above + 1 arson + 1 accident example.</p></div>
+<div class="callout"><b>Before you walk in:</b> If Q says <i>discuss</i> — argue both sides / strengths + limits. If <i>explain</i> — define + how + why it matters. If <i>describe</i> — step-by-step. Always give a Zimbabwe policing example (e.g. murder scene in Harare, RTA, arson at a shop).</div>
+</div>
+</div>
+<div class="footer"><span>Page 2 of 2 • FSI105 Cram Sheet • Based on FSI105-1.pdf</span><span>Section B: Pick your 3 strongest — don't attempt all 6 in exam</span></div>
+</div>
+<script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script></body></html>
